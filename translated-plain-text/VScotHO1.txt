@@ -1,0 +1,582 @@
+Model	Parameter	Address	Conversion	ReadWrite	ByteLength	DefaultValue	Unit	Stepping	DataType	ValuePrecision	LowerBorder	UpperBorder	Values	Descriptions
+VScotHO1	VSKO_Coding_parameters_C00~0x0000	0x0000	NoConversion	R	1			1	Int	NULL	0	1	NULL	Allgemein für 0 oder 1, Ein oder Aus
+VScotHO1	VSKO_Coding_parameters_C01~0x0001	0x0001	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Coding_parameters_C02~0x0002	0x0002	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Coding_parameters_Vi_C08~0x0008	0x0008	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Coding_parameters_C10~0x000A	0x000A	NoConversion	R	1			1	Int	NULL	0	1	NULL	Allgemein für 0 oder 1, Ein oder Aus
+VScotHO1	VSKO_Coding_parameters_C11~0x000B	0x000B	NoConversion	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Coding_parameters_C12~0x000C	0x000C	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Coding_parameters_C13~0x000D	0x000D	Mult2	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Coding_parameters_C14~0x000E	0x000E	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	system_Ident_SX~0x00F8	0x00F8	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	GWG_identifier~0x00F9	0x00F9	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	192,193,194,195,196,197,198,199,200,201,202,203,227	Vitodens mit Vitotronic 100 HC1,Vitodens mit Vitotronic 100 HC2,Vitodens mit Vitotronic 200 HO1,Vitopend mit Vitotronic 100 HC1,Vitopend mit Vitotronic 100 HC2,Vitopend mit Vitotronic 200 HO1,Vitoplus mit Vitotronic 100 HC1,Vitoplus mit Vitotronic 100 HC2,Vitoplus mit Vitotronic 200 HO1,SCOT mit Vitotronic 100 HC1,SCOT mit Vitotronic 100 HC2,SCOT mit Vitotronic 200 HO1,Vitovalor (E3)
+VScotHO1	GWGRegulator_identification~0x00F9	0x00F9	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	157,159,192,193,194,195,196,197,198,199,200,201,202,203	Vitotronic 100 KC2B KC4B,Vitotronic 200 KO1B KO2B,Vitotronic 100 HC1,Vitotronic 100 HC2,Vitotronic 200 HO1,Vitotronic 100 HC1,Vitotronic 100 HC2,Vitotronic 200 HO1,Vitotronic 100 HC1,Vitotronic 100 HC2,Vitotronic 200 HO1,Vitotronic 100 HC1,Vitotronic 100 HC2,Vitotronic 200 HO1
+VScotHO1	software_index~0x00FB	0x00FB	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Temperature_Hydraulic_Switch~0x080C	0x080C	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Low_pass_temperature_value_KTS_A1~0x0810	0x0810	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	150	NULL
+VScotHO1	Low_pass_temperature_value_KTS~0x0810	0x0810	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	127	NULL
+VScotHO1	Low_pass_temperature_value_WW1~0x0812	0x0812	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	150	NULL
+VScotHO1	Low_pass_temperature_value_STS2~0x0814	0x0814	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	127	NULL
+VScotHO1	Low_pass_temperature_value_WW2~0x0814	0x0814	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	150	NULL
+VScotHO1	Low_pass_temperature_value_AGTS~0x0816	0x0816	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	500	NULL
+VScotHO1	Low_pass_temperature_value_VTS~0x081A	0x081A	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	150	NULL
+VScotHO1	Temperature_error_ATS_GWG~0x083A	0x083A	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,,Nicht vorhanden
+VScotHO1	Temperature_error_KTS_GWG~0x083B	0x083B	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,,Nicht vorhanden
+VScotHO1	Temperature_error_STS2~0x083D	0x083D	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,Referenzfehler,nicht vorhanden
+VScotHO1	Temperature_error_VLTS_GWG~0x0840	0x0840	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,,Nicht vorhanden
+VScotHO1	Relay_K12~0x0842	0x0842	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Flow_Switch~0x0883	0x0883	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Operating_hours_burner_1~0x0886	0x0886	Sec2Hour	R	4		ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Operating_hours_burner_GWG~0x0886	0x0886	Sec2Hour	R	4		ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Burner_starts_GWG~0x088A	0x088A	NoConversion	R/W	4			1	Int	1	0	1193045	NULL
+VScotHO1	Burner_starts_GWGReset~0x088A	0x088A	NoConversion	R	4	0		NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	time~0x088E	0x088E	DateTimeBCD	R/W	8			NULL	DateTime	NULL	NULL	NULL	NULL
+VScotHO1	Low_pass_temperature_RTS_A1M1~0x0896	0x0896	Div10	R	2	20	ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	Low_pass_temperature_value_RTS_M2~0x0898	0x0898	Div10	R	2	20	ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	HO2B_Sensor_status_RTS_M1~0x089C	0x089C	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,,Nicht vorhanden
+VScotHO1	HO2B_Sensor_status_RTS_M2~0x089D	0x089D	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,,Nicht vorhanden
+VScotHO1	Operating_hours_Burner_operation_GWG~0x08A7	0x08A7	Sec2Hour	R	4		ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Operating_hours_Burner_ResetGWG~0x08A7	0x08A7	Sec2Hour	R	4	0	ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Part_number_GLP~0x08C0	0x08C0	HexByte2AsciiByte	R	7	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Diverter_valve~0x0A10	0x0A10	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	undefiniert,Richtung Heizen,Mittelstellung,Richtung Warmwasser
+VScotHO1	KM_Error_Mixer~0x0A31	0x0A31	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	KM_Error_AE~0x0A32	0x0A32	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	KM_Error_Pump_A1~0x0A33	0x0A33	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	KM_Error_PumpM2~0x0A34	0x0A34	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	KM_Error_PumpInternal~0x0A35	0x0A35	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	KM_Error_Vitocom~0x0A36	0x0A36	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_Solar~0x0A40	0x0A40	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_Mixer~0x0A44	0x0A44	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_ext_AE~0x0A48	0x0A48	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_Pump_1~0x0A4C	0x0A4C	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_Pump_2~0x0A50	0x0A50	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_Internal_Pump~0x0A54	0x0A54	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_Vitocom~0x0A58	0x0A58	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_FB1~0x0A5C	0x0A5C	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	SW_index_FB2~0x0A60	0x0A60	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	AE_Entrance_1~0x0A80	0x0A80	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	AE_Entrance_2~0x0A81	0x0A81	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Ext_AE_Collect~0x0A82	0x0A82	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	AE_Entrance_0_10~0x0A86	0x0A86	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Part_number_GWG_CodingPlug~0x1010	0x1010	HexByte2AsciiByte	R	7	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_Year~0x1020	0x1020	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_Month~0x1020	0x1020	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_day~0x1020	0x1020	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_MaxHeating_Power~0x1030	0x1030	NoConversion	R	1	0	ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_MaxDHW_Power~0x1030	0x1030	NoConversion	R	1	0	ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_UV~0x1030	0x1030	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	ohne,Viessmann Umschaltventil,Wilo Umschaltventil,Grundfos Umschaltventil
+VScotHO1	GWG_CodingPlug_Identification_number~0x1040	0x1040	RotateBytes	R	2	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_Construction_type_WW~0x1050	0x1050	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4	Umlaufwasserheizer,Kombiwasserheizer ohne Komfortfunktion,Kombiwasserheizer mit Komfortfunktion,Kompaktgerät (Ladespeicher 80l),Kompaktgerät mit Solar (Ladespeicher 260l)
+VScotHO1	GWG_CodingPlug_AreaKTSToMax~0x1050	0x1050	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_AreaKTStollMin~0x1050	0x1050	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_Area_WWS_Target_Max~0x1050	0x1050	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_Area_WWS_Target_Min~0x1050	0x1050	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_burner_type~0x1050	0x1050	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2	einstufiger Brenner,zweistufiger Brenner,modulierender Brenner
+VScotHO1	GWG_CodingPlug_Device_type~0x1050	0x1050	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_HZmax_power~0x1050	0x1050	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_WWmax_power~0x1050	0x1050	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_OffDiff~0x1060	0x1060	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_OffMax~0x1060	0x1060	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_OneDiff~0x1060	0x1060	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_KT_regulator~0x1060	0x1060	Div10	R	1		ecnUnit.Prozent pro K	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_N_KT_regulator~0x1060	0x1060	Mult10	R	1		ecnUnit.Sekunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_pause_Cancellation~0x1060	0x1060	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_pause_Demolition~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_pause~0x1060	0x1060	NoConversion	R	1		ecnUnit.Minuten	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_Federal_Minister~0x1070	0x1070	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_BR_Offset~0x1070	0x1070	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_BR_Opt~0x1070	0x1070	Mult10	R	1		ecnUnit.Sekunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_RPM~0x1070	0x1070	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_BoilerTempMin~0x1070	0x1070	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_After~0x1070	0x1070	NoConversion	R	1		ecnUnit.Sekunden	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_P_Setpoint_SP~0x1070	0x1070	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG80~0x1080	0x1080	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG81~0x1080	0x1080	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG82~0x1080	0x1080	NoConversion	R	1		ecnUnit.Sekunden	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG83~0x1080	0x1080	NoConversion	R	1		ecnUnit.Sekunden	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG84~0x1080	0x1080	Div10	R	1		ecnUnit.Prozent pro K	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG85~0x1080	0x1080	Mult10	R	1		ecnUnit.Sekunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG86~0x1080	0x1080	Mult10	R	1		ecnUnit.Sekunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG87~0x1080	0x1080	NoConversion	R	1		ecnUnit.K	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG88~0x1080	0x1080	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2	Regelfunktion,AUS,EIN
+VScotHO1	GWG_CodingPlug_GWG91~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG92~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG93~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG94~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG95~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG96~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG97~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG98~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG99~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWG9A~0x1090	0x1090	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA0~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA1~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA2~0x10A0	0x10A0	Mult2	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA3~0x10A0	0x10A0	Mult2	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA4~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA5~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA6~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA7~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA8~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGA9~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGAA~0x10A0	0x10A0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB0~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB1~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB2~0x10B0	0x10B0	Mult2	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB3~0x10B0	0x10B0	Mult2	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB4~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB5~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB6~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB7~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB8~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGB9~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGBA~0x10B0	0x10B0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC0~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC1~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC2~0x10C0	0x10C0	Mult2	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC3~0x10C0	0x10C0	Mult2	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC4~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC5~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC6~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC7~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC8~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGC9~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	GWG_CodingPlug_GWGCA~0x10C0	0x10C0	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	Operating_Economy_Mode_A1M1~0x2302	0x2302	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Party_operation_A1M1~0x2303	0x2303	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Operating_RT_Setpoint_A1M1~0x2306	0x2306	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	3	37	NULL
+VScotHO1	Operating_RT_Setpoint_Reduced_A1M1~0x2307	0x2307	NoConversion	R/W	1	3	ecnUnit.Grad C	1	Int	NULL	3	37	NULL
+VScotHO1	UserRoomTemperatureSetpoint_party_A1_M1~0x2308	0x2308	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	4	37	NULL
+VScotHO1	Holiday_Start_A1M1~0x2309	0x2309	DateBCD	R/W	8	01.01.1970		NULL	DateTime	3	NULL	NULL	NULL
+VScotHO1	HolidayEndA1M1~0x2311	0x2311	DateBCD	R/W	8	01.01.1970		NULL	DateTime	3	NULL	NULL	NULL
+VScotHO1	External_RT_Setpoint_A1M1~0x2321	0x2321	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	0	37	NULL
+VScotHO1	Control_unit_BA_GWGA1~0x2323	0x2323	NoConversion	R/W	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4	Abschalt,Nur WW,Heizen + WW,Dauernd Reduziert,Dauernd Normal
+VScotHO1	HK_Current_operating_mode_A1M1~0x2500	0x2500	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	Abschaltbetrieb,Reduzierter Betrieb,Normalbetrieb,Normalbetrieb
+VScotHO1	HK_Risk_of_frost_activeA1M1~0x2500	0x2500	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	HK_Current_room_setpoint_temperature_A1M1~0x2500	0x2500	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	HK1_identifier~0x2520	0x2520	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	,,
+VScotHO1	HK_Controller_variant_A1M1~0x2521	0x2521	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5	Konstantregelung,VT-Soll-Vorgabe ueber LON,Witterungsgefuehrte Regelung,Raumregelung,Estrichprogramm aktiv,Heizkreis nicht vorhanden
+VScotHO1	HK_Holiday_operation_A1M1~0x2535	0x2535	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	VT_Target_temperature_A1M1~0x2544	0x2544	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	External_operating_mode_switching_A1M1~0x2549	0x2549	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	KA0_Remote_control_identifier_A1M1~0x27A0	0x27A0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	nicht vorhanden,Vitotrol 200,Vitotrol 300
+VScotHO1	KA0_Config_ID_Remote_Control_A1M1~0x27A0	0x27A0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 ohne,1 mit Vitotrol 200,2 mit Vitotrol 300
+VScotHO1	KA2_ConfiStoragePriority_A1M1~0x27A2	0x27A2	NoConversion	R/W	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	0 kein Speichervorrang,1 Vorrang auf Mischer,2 Speichervorrang,3 gleitender Vorrang,4 gleitender Vorrang,5 gleitender Vorrang,6 gleitender Vorrang,7 gleitender Vorrang,8 gleitender Vorrang,9 gleitender Vorrang,10 gleitender Vorrang,11 gleitender Vorrang,12 gleitender Vorrang,13 gleitender Vorrang,14 gleitender Vorrang,15 gleitender Vorrang
+VScotHO1	KA3_ConfFrostgrenzeA1M1_GWG~0x27A3	0x27A3	NoConversion	R/W	1	5	ecnUnit.Grad C	1	Float	NULL	-9	15	NULL
+VScotHO1	KA4_ConfigNo_frost_protection_functionA1M1~0x27A4	0x27A4	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 aktiv,1 blockiert
+VScotHO1	KA5_Conf_Summer_Saving_Switch_Threshold_A1M1~0x27A5	0x27A5	NoConversion	R/W	1	5		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	0 ohne HPL-Funktion,1 AT > RTsoll + 5 K,2 AT > RTsoll + 4 K,3 AT > RTsoll + 3 K,4 AT > RTsoll + 2 K,5 AT > RTsoll + 1 K,6 AT > RTsoll,7 AT > RTsoll - 1 K,8 AT > RTsoll - 2 K,9 AT > RTsoll - 3 K,10 AT > RTsoll - 4 K,11 AT > RTsoll - 5 K,12 AT > RTsoll - 6 K,13 AT > RTsoll - 7 K,14 AT > RTsoll - 8 K,15 AT > RTsoll - 9 K
+VScotHO1	KA6_ConfAbsoluteSummerSavingsA1M1~0x27A6	0x27A6	NoConversion	R/W	1	36	ecnUnit.Grad C	1	Int	NULL	5	36	NULL
+VScotHO1	KA7_Conf_Mixer_Saving_Function_M1~0x27A7	0x27A7	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne,1 Mischersparfunktion
+VScotHO1	KA9_ConfiHKpumpeAtReducedA1M1~0x27A9	0x27A9	NoConversion	R/W	1	7	Minuten	1	Int	NULL	0	15	NULL
+VScotHO1	KB0_Conf_Room_Connection_A1M1~0x27B0	0x27B0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 WS - WS,1 WS - RS,2 RS - WS,3 RS - RS
+VScotHO1	KB2_ConfRoomInfluenceA1M1~0x27B2	0x27B2	NoConversion	R/W	1	8		1	Int	NULL	0	31	NULL
+VScotHO1	KB5_Conf_Room_Summer_Savings_GWGA1M1~0x27B5	0x27B5	NoConversion	R/W	1	0		1	Int	NULL	0	8	NULL
+VScotHO1	KC5_ConfigMinimum_limitA1M1~0x27C5	0x27C5	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	1	127	NULL
+VScotHO1	KC6_ConfigMaxLimit_VT_Target_value_A1M1~0x27C6	0x27C6	NoConversion	R/W	1	74	ecnUnit.Grad C	1	Int	NULL	1	127	NULL
+VScotHO1	KD3_ConfInclination_A1~0x27D3	0x27D3	Div10	R/W	1	1.4		0.1	Float	NULL	0.2	3.5	NULL
+VScotHO1	KD3_ConfInclination_A1D~0x27D3	0x27D3	Div10	R/W	1	1.4		0.1	Float	NULL	0.2	3.5	NULL
+VScotHO1	KD4_Confirmation_Level_A1~0x27D4	0x27D4	NoConversion	R/W	1	0	ecnUnit.K	1	Float	NULL	-13	40	NULL
+VScotHO1	KD4_Confirmation_Level_A1D~0x27D4	0x27D4	NoConversion	R/W	1	0	ecnUnit.K	1	Float	NULL	-13	40	NULL
+VScotHO1	KD5_ConfImpactExtBA_Switch_A1M1~0x27D5	0x27D5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Abschalt-Reduziert,1 Heizbetrieb
+VScotHO1	KD5_EffectExtBA_Switch_A1M1~0x27D5	0x27D5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Abschalt-Reduziert,1 Heizbetrieb
+VScotHO1	KE1_ConfigOffsetRoomTemp_Target_temperature_A1M1~0x27E1	0x27E1	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Bereich 3 bis 23 °C,1 Bereich 10 bis 30 °C,2 Bereich 17 bis 37 °C
+VScotHO1	KE2_ConfigRoomTemp_Correction_Remote_Control_A1M1~0x27E2	0x27E2	NoConversion	R/W	1	50		1	Int	NULL	0	99	NULL
+VScotHO1	KE5_ConfigID_D_Pump_A1_GWG~0x27E5	0x27E5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 stufig,1 drehzahlgeregelt
+VScotHO1	KE5_ConfigID_D_Pump_A1M1_KM~0x27E5	0x27E5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+VScotHO1	KE6_ConfMaxRotationA1M1_GWG~0x27E6	0x27E6	NoConversion	R/W	1	65	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KE7_ConfMinRotationA1M1_GWG~0x27E7	0x27E7	NoConversion	R/W	1	30	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KE8_ConfNebenbetriebA1M1_GWG~0x27E8	0x27E8	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 minimal nach Cod. E7,1 reduziert nach Cod. E9
+VScotHO1	KE9_Config_RPM_Reduced_A1M1_GWG~0x27E9	0x27E9	NoConversion	R/W	1	45	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KF1_Confiture_temperature_program_M1~0x27F1	0x27F1	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	Passiv,Diagramm 1,Diagramm 2,Diagramm 3,Diagramm 4,Diagramm 5,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default
+VScotHO1	KF2_Confirmation_Party_Time_GWGA1~0x27F2	0x27F2	NoConversion	R/W	1	8	ecnUnit.Stunden	1	Int	NULL	0	12	NULL
+VScotHO1	KF8_ConfStartModTRSolllredA1~0x27F8	0x27F8	NoConversion	R/W	1	-5	ecnUnit.Grad C	1	Float	NULL	-61	10	NULL
+VScotHO1	KF9_ConfEndeModTRSollredA1~0x27F9	0x27F9	NoConversion	R/W	1	-14	ecnUnit.Grad C	1	Float	NULL	-60	10	NULL
+VScotHO1	KFA_ConfiUberhoehungVTSollA1~0x27FA	0x27FA	NoConversion	R/W	1	20	ecnUnit.Prozent	1	Int	NULL	0	50	NULL
+VScotHO1	KFB_ConfDauerUberhoehungVTSollA1~0x27FB	0x27FB	Mult2	R/W	1	60	ecnUnit.Minuten	1	Float	NULL	0	300	NULL
+VScotHO1	Flow_temperature_M1~0x2900	0x2900	Div10	R	2	20	ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	HK_Pump_condition_A1M1~0x2906	0x2906	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Operating_saving_mode_M2~0x3302	0x3302	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Service_Party_operation_M2~0x3303	0x3303	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Operating_RT_Setpoint_M2~0x3306	0x3306	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	3	37	NULL
+VScotHO1	Operating_RT_Setpoint_Reduced_M2~0x3307	0x3307	NoConversion	R/W	1	3	ecnUnit.Grad C	1	Int	NULL	3	37	NULL
+VScotHO1	UserRoomTemperatureSetpoint_party_M2~0x3308	0x3308	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	4	37	NULL
+VScotHO1	Holiday_start_M2~0x3309	0x3309	DateBCD	R/W	8	01.01.1970		NULL	DateTime	3	NULL	NULL	NULL
+VScotHO1	End_of_Holidays_M2~0x3311	0x3311	DateBCD	R/W	8	01.01.1970		NULL	DateTime	3	NULL	NULL	NULL
+VScotHO1	External_RT_Setpoint_M2~0x3321	0x3321	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	0	37	NULL
+VScotHO1	Control_unit_BA_GWGM2~0x3323	0x3323	NoConversion	R/W	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4	Abschalt,Nur WW,Heizen + WW,Dauernd Reduziert,Dauernd Normal
+VScotHO1	HK_Current_operating_mode_M2~0x3500	0x3500	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	Abschaltbetrieb,Reduzierter Betrieb,Normalbetrieb,Normalbetrieb
+VScotHO1	HK_Risk_of_frost_activeM2~0x3500	0x3500	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	HK_Current_room_setpoint_temperature_M2~0x3500	0x3500	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	HK_Controller_variant_M2~0x3521	0x3521	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5	Konstantregelung,VT-Soll-Vorgabe ueber LON,Witterungsgefuehrte Regelung,Raumregelung,Estrichprogramm aktiv,Heizkreis nicht vorhanden
+VScotHO1	HK_Holiday_resort_M2~0x3535	0x3535	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	VT_Target_temperature_M2~0x3544	0x3544	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	External_operating_mode_switching_M2~0x3549	0x3549	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	KA0_Remote_control_M2~0x37A0	0x37A0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	nicht vorhanden,Vitotrol 200,Vitotrol 300
+VScotHO1	KA0_Config_ID_Remote_Control_M2~0x37A0	0x37A0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 ohne,1 mit Vitotrol 200,2 mit Vitotrol 300
+VScotHO1	KA2_Conf_Storage_Priority_M2~0x37A2	0x37A2	NoConversion	R/W	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	0 kein Speichervorrang,1 Vorrang auf Mischer,2 Speichervorrang,3 gleitender Vorrang,4 gleitender Vorrang,5 gleitender Vorrang,6 gleitender Vorrang,7 gleitender Vorrang,8 gleitender Vorrang,9 gleitender Vorrang,10 gleitender Vorrang,11 gleitender Vorrang,12 gleitender Vorrang,13 gleitender Vorrang,14 gleitender Vorrang,15 gleitender Vorrang
+VScotHO1	KA3_ConfFrostgrenzeM2_GWG~0x37A3	0x37A3	NoConversion	R/W	1	5	ecnUnit.Grad C	1	Float	NULL	-9	15	NULL
+VScotHO1	KA4_ConfiNo_frost_protection_functionM2~0x37A4	0x37A4	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 aktiv,1 blockiert
+VScotHO1	KA5_Conf_Summer_Saving_Switch_Threshold_M2~0x37A5	0x37A5	NoConversion	R/W	1	5		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	0 ohne HPL-Funktion,1 AT > RTsoll + 5 K,2 AT > RTsoll + 4 K,3 AT > RTsoll + 3 K,4 AT > RTsoll + 2 K,5 AT > RTsoll + 1 K,6 AT > RTsoll,7 AT > RTsoll - 1 K,8 AT > RTsoll - 2 K,9 AT > RTsoll - 3 K,10 AT > RTsoll - 4 K,11 AT > RTsoll - 5 K,12 AT > RTsoll - 6 K,13 AT > RTsoll - 7 K,14 AT > RTsoll - 8 K,15 AT > RTsoll - 9 K
+VScotHO1	KA6_ConfAbsoluteSummerSavingsM2~0x37A6	0x37A6	NoConversion	R/W	1	36	ecnUnit.Grad C	1	Int	NULL	5	36	NULL
+VScotHO1	KA7_ConfiMixer_saving_function_M2~0x37A7	0x37A7	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne,1 Mischersparfunktion
+VScotHO1	KA8_ConfigEffect_on_pump~0x37A8	0x37A8	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne,1 M2 setzt Anforderung an Int.Pumpe
+VScotHO1	KA9_ConfiHKpumpeAtReducedM2~0x37A9	0x37A9	NoConversion	R/W	1	7	Minuten	1	Int	NULL	0	15	NULL
+VScotHO1	KB0_Conf_Room_Connection_M2~0x37B0	0x37B0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 WS - WS,1 WS - RS,2 RS - WS,3 RS - RS
+VScotHO1	KB2_ConfRoomInfluenceM2~0x37B2	0x37B2	NoConversion	R/W	1	8		1	Int	NULL	0	31	NULL
+VScotHO1	KB5_Conf_Room_Summer_Savings_GWGM2~0x37B5	0x37B5	NoConversion	R/W	1	0		1	Int	NULL	0	8	NULL
+VScotHO1	KC5_Confidence_minimum_limit_M2~0x37C5	0x37C5	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	1	127	NULL
+VScotHO1	KC6_ConfigMaxLimit_VT_SetpointM2~0x37C6	0x37C6	NoConversion	R/W	1	74	ecnUnit.Grad C	1	Int	NULL	1	127	NULL
+VScotHO1	KD3_ConfInclinationM2~0x37D3	0x37D3	Div10	R/W	1	1.4		0.1	Float	NULL	0.2	3.5	NULL
+VScotHO1	KD3_ConfInclinationM2D~0x37D3	0x37D3	Div10	R/W	1	1.4		0.1	Float	NULL	0.2	3.5	NULL
+VScotHO1	KD4_Confirmation_Level_M2~0x37D4	0x37D4	NoConversion	R/W	1	0	ecnUnit.K	1	Float	NULL	-13	40	NULL
+VScotHO1	KD4_ConfLevelM2D~0x37D4	0x37D4	NoConversion	R/W	1	0	ecnUnit.K	1	Float	NULL	-13	40	NULL
+VScotHO1	KD5_ConfImpactExtBA_Switching_M2~0x37D5	0x37D5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Abschalt-Reduziert,1 Heizbetrieb
+VScotHO1	KD5_EffectExtBA_Switching_M2~0x37D5	0x37D5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	Abschalt-Reduziert,Heizbetrieb
+VScotHO1	KE1_ConfigOffsetRoomTemp_Target_temperature_M2~0x37E1	0x37E1	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Bereich 3 bis 23 °C,1 Bereich 10 bis 30 °C,2 Bereich 17 bis 37 °C
+VScotHO1	KE2_ConfigRoomTemp_Correction_Remote_Control_M2~0x37E2	0x37E2	NoConversion	R/W	1	50		1	Int	NULL	0	99	NULL
+VScotHO1	KE5_ConfigID_D_PumpM2_GWG~0x37E5	0x37E5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 stufig,1 drehzahlgeregelt
+VScotHO1	KE5_ConfigID_D_PumpM2KM~0x37E5	0x37E5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+VScotHO1	KE6_ConfMaxRotationM2_GWG~0x37E6	0x37E6	NoConversion	R/W	1	65	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KE7_ConfMinRotationM2_GWG~0x37E7	0x37E7	NoConversion	R/W	1	30	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KE8_ConfNebenbetriebM2_GWG~0x37E8	0x37E8	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 minimal nach Cod. E7,1 reduziert nach Cod. E9
+VScotHO1	KE9_ConfiDPumpeMinDrehzahlreduzierM2~0x37E9	0x37E9	NoConversion	R/W	1	20	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KE9_Config_RPM_Reduced_M2_GWG~0x37E9	0x37E9	NoConversion	R/W	1	45	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	KF1_Conficent_Temperature_Program_M2~0x37F1	0x37F1	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	Passiv,Diagramm 1,Diagramm 2,Diagramm 3,Diagramm 4,Diagramm 5,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default
+VScotHO1	KF2_Confirmation_Party_Time_GWGM2~0x37F2	0x37F2	NoConversion	R/W	1	8	ecnUnit.Stunden	1	Int	NULL	0	12	NULL
+VScotHO1	KF8_ConfStartModTRSollredM2~0x37F8	0x37F8	NoConversion	R/W	1	-5	ecnUnit.Grad C	1	Float	NULL	-61	10	NULL
+VScotHO1	KF9_ConfEndeModTRSSoldM2~0x37F9	0x37F9	NoConversion	R/W	1	-14	ecnUnit.Grad C	1	Float	NULL	-60	10	NULL
+VScotHO1	KFA_ConfiUberhoehungVTSollM2~0x37FA	0x37FA	NoConversion	R/W	1	20	ecnUnit.Prozent	1	Int	NULL	0	50	NULL
+VScotHO1	KFB_ConfiDurationIncreaseVTSollM2~0x37FB	0x37FB	Mult2	R/W	1	60	ecnUnit.Minuten	1	Float	NULL	0	300	NULL
+VScotHO1	Flow_temperature_M2~0x3900	0x3900	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+VScotHO1	HK_Pump_status_M2~0x3906	0x3906	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	VSKO_Scot_CES_P0~0x4000	0x4000	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P0~0x4000	0x4000	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P1~0x4001	0x4001	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P1~0x4001	0x4001	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P0~0x4002	0x4002	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P2~0x4002	0x4002	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P3~0x4003	0x4003	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P3~0x4003	0x4003	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P4~0x4004	0x4004	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P4~0x4004	0x4004	NoConversion	R	1		Pts	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P5~0x4005	0x4005	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P5~0x4005	0x4005	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P6~0x4006	0x4006	MultOffset	R	1		ecnUnit.U pro min	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P6~0x4006	0x4006	MultOffset	R	1		ecnUnit.U pro min	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P7~0x4007	0x4007	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P7~0x4007	0x4007	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P8~0x4008	0x4008	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P8~0x4008	0x4008	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	0x4009	0x4009	MultOffset	R	1		ecnUnit.U pro min	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_GFA_P9~0x4009	0x4009	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P9~0x4009	0x4009	MultOffset	R	1		ecnUnit.U pro min	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P10~0x400A	0x400A	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P10~0x400A	0x400A	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P11~0x400B	0x400B	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P11~0x400B	0x400B	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P12~0x400C	0x400C	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P13~0x400D	0x400D	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P13~0x400D	0x400D	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P14~0x400E	0x400E	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P14~0x400E	0x400E	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P15~0x400F	0x400F	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P15~0x400F	0x400F	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P16~0x4010	0x4010	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P16~0x4010	0x4010	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P17~0x4011	0x4011	Div10	R	1		ecnUnit.Sekunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P17~0x4011	0x4011	Div10	R	1		ecnUnit.Sekunden	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P18~0x4012	0x4012	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P18~0x4012	0x4012	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P25~0x4019	0x4019	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P25~0x4019	0x4019	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	0x401_A	0x401A	MultOffset	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P26~0x401A	0x401A	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P27~0x401B	0x401B	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P27~0x401B	0x401B	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	0x401_C	0x401C	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P28~0x401C	0x401C	NoConversion	R	1		Pkt	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	0x401_D	0x401D	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P29~0x401D	0x401D	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P30~0x401E	0x401E	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P30~0x401E	0x401E	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P70~0x4046	0x4046	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P71~0x4047	0x4047	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P72~0x4048	0x4048	NoConversion	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P72~0x4048	0x4048	NoConversion	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P73~0x4049	0x4049	NoConversion	R	1		ecnUnit.Prozent	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P73~0x4049	0x4049	NoConversion	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P74~0x404A	0x404A	NoConversion	R	1			NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P75~0x404B	0x404B	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P76~0x404C	0x404C	Mult2	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P77~0x404D	0x404D	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P78~0x404E	0x404E	MultOffset	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P79~0x404F	0x404F	MultOffset	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P80~0x4050	0x4050	NoConversion	R	1	32		NULL	VarChar	NULL	NULL	NULL	32,33,34,35,36,37,38,39,65,66	20h = 32 = GFA,21h = 33 = SCOT,22h = 34 = Dover,23h = 35 = CES,24h = 36 = NEC,25h = 37 = Scot-Chip-ET,26h = 38 = Scot-Chip-eSTB,27h = 39 = VI-Chip,41h = 65 = OEFA,42h = 66 = ÖFA-Chip (Vi)
+VScotHO1	VSKO_Scot_CES_P81~0x4051	0x4051	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P82~0x4052	0x4052	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P83~0x4053	0x4053	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P84~0x4054	0x4054	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P85~0x4055	0x4055	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P86~0x4056	0x4056	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P87~0x4057	0x4057	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P88~0x4058	0x4058	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_GFA_P89~0x4059	0x4059	NoConversion	R	1			1	Int	NULL	0	1	NULL	Allgemein für 0 oder 1, Ein oder Aus
+VScotHO1	VSKO_Scot_CES_P89~0x4059	0x4059	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_P89~0x4059	0x4059	NoConversion	R	1			1	Int	NULL	0	1	NULL	Allgemein für 0 oder 1, Ein oder Aus
+VScotHO1	VSKO_Scot_CES_P90~0x405A	0x405A	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P100~0x4064	0x4064	MultOffset	R	1		ecnUnit.Prozent	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P101~0x4065	0x4065	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P102~0x4066	0x4066	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P103~0x4067	0x4067	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P104~0x4068	0x4068	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P105~0x4069	0x4069	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P106~0x406A	0x406A	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P107~0x406B	0x406B	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	VSKO_Scot_CES_P108~0x406C	0x406C	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Low_pass_temperature_value_ATS~0x5525	0x5525	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	-60	60	NULL
+VScotHO1	Mixed_AT~0x5527	0x5527	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	-60	60	NULL
+VScotHO1	boiler_setpoint_eff~0x555A	0x555A	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	GWG_flame~0x55D3	0x55D3	NoConversion	R	9			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	GWG_Locking_mechanism~0x55D3	0x55D3	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	Nein,Ja
+VScotHO1	GWG_Flame_1~0x55DD	0x55DD	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	RKR_GWG_VSDataKTS_Target~0x55E0	0x55E0	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Post_heating_suppression~0x55FE	0x55FE	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	K06_ConfKTMaxGWG~0x5706	0x5706	NoConversion	R/W	1	74	ecnUnit.Grad C	1	Int	NULL	20	127	NULL
+VScotHO1	K21_Confi_Operating_Hours_Burner_maintenance~0x5721	0x5721	Mult100	R/W	1	0	ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	K21_ConfiOperatingHoursBurnerWaiter100~0x5721	0x5721	Mult100	R/W	1	0	ecnUnit.Stunden	100	Float	NULL	0	10000	NULL
+VScotHO1	K23_Confirmation_time_interval_maintenance~0x5723	0x5723	NoConversion	R	1	0	ecnUnit.Monate	NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	K23_Confirmation_time_interval_maintenance~0x5723	0x5723	NoConversion	R/W	1	0	ecnUnit.Monate	1	Int	NULL	0	24	NULL
+VScotHO1	K24_ConfigStatus_maintenance~0x5724	0x5724	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	K24_Confirmation_Status_Maintenance~0x5724	0x5724	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Grundzustand,1 Wartung
+VScotHO1	K24_Configuration_Status_Maintenance_Function_Reset~0x5724	0x5724	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	K28_Confirmation_Interval_Ignition~0x5728	0x5728	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 inaktiv,1 aktiv
+VScotHO1	K2E_Confidential_connection~0x572E	0x572E	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne,1 vorhanden
+VScotHO1	K2E_ConfID_Connection_D~0x572E	0x572E	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+VScotHO1	K2F_ConfiVentilation~0x572F	0x572F	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 inaktiv,1 Entlüftung,2 Befüllung
+VScotHO1	K30_ID_IntPump~0x5730	0x5730	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 stufig,1 drehzahlgeregelt,2 - Interne Pumpe drehzahlgeregelt mit Volumenstrom
+VScotHO1	K30_ID_IntPumpKM~0x5730	0x5730	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	nicht vorhanden,vorhanden,2 - Interne Pumpe drehzahlgeregelt mit Volumenstrom
+VScotHO1	K31_Speed_pump~0x5731	0x5731	NoConversion	R/W	1	65		1	Int	NULL	0	100	NULL
+VScotHO1	K32_ConfExtLock~0x5732	0x5732	NoConversion	R/W	1	0		1	Int	NULL	0	15	NULL
+VScotHO1	K34_ConfExtAnf~0x5734	0x5734	NoConversion	R/W	1	0		1	Int	NULL	0	23	NULL
+VScotHO1	K38_ConfErrorByteGFA_D~0x5738	0x5738	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	K38_ConfErrorByteGFA~0x5738	0x5738	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	operation_DHW_SetpointTemperature~0x6300	0x6300	NoConversion	R/W	1	50	ecnUnit.Grad C	1	Int	NULL	10	95	NULL
+VScotHO1	DHW_Target_temperature_current~0x6500	0x6500	Div10	R	2	50	ecnUnit.Grad C	1	Float	NULL	10	95	NULL
+VScotHO1	DHW_Status_NR1~0x650A	0x650A	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2	Ladung inaktiv,in Ladung,im Nachlauf
+VScotHO1	Storage_charging_pump~0x6513	0x6513	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	circulation_pump~0x6515	0x6515	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	KM_Error_Vitosolic~0x6550	0x6550	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	Solar_charging~0x6551	0x6551	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	Solar_pump~0x6552	0x6552	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	Solar_heat~0x6560	0x6560	NoConversion	R	4		ecnUnit.kWh	NULL	Int	NULL	0	4294967296	NULL
+VScotHO1	Solar_collector_temperature~0x6564	0x6564	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	-20	250	NULL
+VScotHO1	Solar_storage_temperature~0x6566	0x6566	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	127	NULL
+VScotHO1	Solar_hours~0x6568	0x6568	NoConversion	R	2		ecnUnit.Stunden	1	Int	NULL	0	65536	NULL
+VScotHO1	Solar_SW_index~0x656A	0x656A	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	K56_ConfigDHW_Target_temperature_range_GWG~0x6756	0x6756	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Bereich 10-60°C,1Bereich 10-Maximum
+VScotHO1	K58_ConfigDHW_Target_temperature_2~0x6758	0x6758	NoConversion	R/W	1	0	ecnUnit.Grad C	1	Int	NULL	0	95	NULL
+VScotHO1	K59_ConfigDHW_Switch_on_offset~0x6759	0x6759	NoConversion	R/W	1	0	ecnUnit.K	NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10	2 ½  K unter Soll,1 K unter Soll,2 K unter Soll,3 K unter Soll,4 K unter Soll,5 K unter Soll,6 K unter Soll,7 K unter Soll,8 K unter Soll,9 K unter Soll,10 K unter Soll
+VScotHO1	K5B_Configuration_connection_storage~0x675B	0x675B	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 vor Weiche,1 hinter Weiche
+VScotHO1	K60_ConfigDHW_GWG_Boiler_offset~0x6760	0x6760	NoConversion	R/W	1	20	ecnUnit.K	1	Int	NULL	5	25	NULL
+VScotHO1	K62_ConfiL_pump_afterrun_GWG~0x6762	0x6762	NoConversion	R/W	1	2	ecnUnit.Minuten	1	Int	NULL	0	15	NULL
+VScotHO1	K65_Confibau_type_changeover_valve_D~0x6765	0x6765	NoConversion	R	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	ohne,Viessmann Ventil,Wilo Ventil,Grundfos Ventil
+VScotHO1	K65_Confibau_type_changeover_valve~0x6765	0x6765	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 ohne,1 Viessmann Ventil,2 Wilo Ventil,3 Grundfos Ventil
+VScotHO1	K67_ConfigDHW_Setpoint3~0x6767	0x6767	NoConversion	R/W	1	40		1	Int	NULL	0	95	NULL
+VScotHO1	K6C_Confi_SpeedWW~0x676C	0x676C	NoConversion	R/W	1	100	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	K6D_ConfiAnzapffunktion~0x676D	0x676D	NoConversion	R/W	1	0		1	Int	NULL	0	15	NULL
+VScotHO1	K6F_ConfBorderWW~0x676F	0x676F	NoConversion	R/W	1	100	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	K71_ConfiZpumpeBeiWW_Setpoint1~0x6771	0x6771	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Regelfunktion,1 AUS,2 EIN
+VScotHO1	K72_ConfiZpumpeBeiWW_Setpoint2~0x6772	0x6772	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Regelfunktion,1 AUS,2 EIN
+VScotHO1	K73_ConfiZ_pump_interval_release~0x6773	0x6773	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7	0 Schaltuhr,1 pro Stunde,2 pro Stunde,3 pro Stunde,4 pro Stunde,5 pro Stunde,6 pro Stunde,EIN
+VScotHO1	Control_unit_SW_index~0x7330	0x7330	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	Relay_test_GWG200x~0x7500	0x7500	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,11,12,13,14,15,40,41,42	INAKTIV,ALLE PASSIV,BRENNER MIN LEISTUNG,BRENNER MAX LEISTUNG,INTERNE PUMPE,VENTIL HEIZEN,VENTIL MITTE,VENTIL WARMWASSER,AE INTERN RELAIS K12,AE EXTERN HKP,AE EXTERN SLP,AE EXTERN ZP,AE EXTERN SAMMELSTÖRUNG,HEIZKREISPUMPE M2,MISCHER M2 AUF,MISCHER M2 ZU
+VScotHO1	Last_service_interval_reset~0x756C	0x756C	NoConversion	R/W	4		ecnUnit.Monate	NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Last_service_interval~0x756C	0x756C	LastCheckInterval	R	4		ecnUnit.Monate	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	Last_burner_maintenance_reset~0x7570	0x7570	NoConversion	R/W	4		ecnUnit.Stunden	NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Last_burner_maintenance~0x7570	0x7570	LastBurnerCheck	R	4		ecnUnit.Stunden	1	Float	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA01~0x7590	0x7590	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA02~0x7599	0x7599	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA03~0x75A2	0x75A2	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA04~0x75AB	0x75AB	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA05~0x75B4	0x75B4	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA06~0x75BD	0x75BD	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA07~0x75C6	0x75C6	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA08~0x75CF	0x75CF	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA09~0x75D8	0x75D8	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA10~0x75E1	0x75E1	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA11~0x75EA	0x75EA	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA12~0x75F3	0x75F3	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA13~0x75FC	0x75FC	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA14~0x7605	0x7605	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA15~0x760E	0x760E	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA16~0x7617	0x7617	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA17~0x7620	0x7620	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA18~0x7629	0x7629	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA19~0x7632	0x7632	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ErrorHisFA20~0x763B	0x763B	NoConversion	R	9			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	GFA_identifier~0x7650	0x7650	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	KS_Map_GWG_identifier~0x7656	0x7656	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	KS_Map_GWG_Rev_F~0x7656	0x7656	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	KS_Map_GWG_Rev_R~0x7656	0x7656	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	KS_Map_GWG_type~0x7656	0x7656	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+VScotHO1	KS_Map_GWG_Type_1~0x7656	0x7656	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,32,35,36	Unbekanntes Gerät,Wandgerät,Wandgerät GWG 2010,Wandgerät GWG 2012
+VScotHO1	Digital_output_Internal_pump~0x7660	0x7660	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	AUS,EIN,AUS,EIN
+VScotHO1	Internal_pump_speed~0x7660	0x7660	NoConversion	R	1		ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	Exit_HKP_A1~0x7663	0x7663	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	AUS,EIN,AUS,EIN
+VScotHO1	HKP_A1_speed~0x7663	0x7663	NoConversion	R	1		ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	Exit_HKP_M2~0x7665	0x7665	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	AUS,EIN,AUS,EIN
+VScotHO1	HKP_M2_speed~0x7665	0x7665	NoConversion	R	1		ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+VScotHO1	K00_Confidential_investment_scheme_GWG_W~0x7700	0x7700	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	1,2,3,4,5,6	1 A1,2 A1  + WW,3 M2,4 M2 +  WW,5 A1  + M2,6 A1  + M2 + WW
+VScotHO1	K00_Mixer_extension_KM~0x7700	0x7700	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10	nicht vorhanden,nicht vorhanden,nicht vorhanden,vorhanden,vorhanden,vorhanden,vorhanden,,,,
+VScotHO1	K01_Confectionery_plant_type_GWG~0x7701	0x7701	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	1.2	1 Einkessel,2 Mehrkessel VI-Kaskade
+VScotHO1	K50_Controller_variant~0x7750	0x7750	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	Initialisierung,Konstant,Konstant mit Uhr,Witterungsgeführt
+VScotHO1	K52_Confection~0x7752	0x7752	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 nicht vorhanden,1 vorhanden
+VScotHO1	K53_Ranking~0x7753	0x7753	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 Sammelstörung,1 Zirkulationspumpe,2 ext. Heizkreispumpe,3 Speicherladepumpe
+VScotHO1	K53_Ranking_D~0x7753	0x7753	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	Sammelstörung,Zirkulationspumpe,ext. Heizkreispumpe,Speicherladepumpe
+VScotHO1	K54_Solar_info~0x7754	0x7754	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	nicht vorhanden,Vitosolic 100,Vitosolic 200
+VScotHO1	K54_Solar~0x7754	0x7754	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 ohne,1 Vitosolic 100,2 Vitosolic 200
+VScotHO1	K76_GWGi_Communication_Module_D~0x7776	0x7776	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	ohne,LON-Modul,Kaskaden-Modul
+VScotHO1	K76_Communication_module_GWG~0x7776	0x7776	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 ohne,1 LON-Modul,2 Kaskaden-Modul,3 LAN Modul
+VScotHO1	K76_Confirmation_Communication_Module_D~0x7776	0x7776	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	ohne,LON-Modul,HV-Bus-Modul
+VScotHO1	K77_ConfigVI_Participant_number_V100_V300_D~0x7777	0x7777	NoConversion	R	1	1		1	Int	NULL	1	99	NULL
+VScotHO1	K77_ConfigVI_Participant_number_V100_V300~0x7777	0x7777	NoConversion	R/W	1	1		1	Int	NULL	1	99	NULL
+VScotHO1	K78_ConfiNVCommunicationLONV100GC1_D~0x7778	0x7778	NoConversion	R	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	gesperrt,freigegeben
+VScotHO1	K78_ConfiNVCommunicationLONV100GC1~0x7778	0x7778	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 gesperrt,1 freigegeben
+VScotHO1	K79_ConfigErrorManagerV100_V050_D~0x7779	0x7779	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	kein Manager,Fehlermanager
+VScotHO1	K79_ConfigErrorManagerV100_V050~0x7779	0x7779	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 kein Manager,1 Fehlermanager
+VScotHO1	K79_ConfigErrorManagerV300_V333~0x7779	0x7779	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 kein Manager,1 Fehlermanager
+VScotHO1	K7B_Config_Clock_function_Send~0x777B	0x777B	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht senden,senden
+VScotHO1	K7B_ConfFunctionClockSend_3~0x777B	0x777B	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 nicht senden,1 senden
+VScotHO1	K7F_Confirmation_single_family_house~0x777F	0x777F	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 Mehrparteienhaus,1 Einfamilienhaus
+VScotHO1	K80_ConfErrorDelay~0x7780	0x7780	Mult5	R/W	1	30	ecnUnit.Sekunden	5	Float	NULL	5	995	NULL
+VScotHO1	K81_Config_Function_watch_D~0x7781	0x7781	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	nicht uebernehmen,nicht uebernehmen,nicht uebernehmen,uebernehmen
+VScotHO1	K81_ConfFunction_Clock~0x7781	0x7781	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 Uhr ohne Sommerzeit,1 Uhr mit Sommerzeit,2 Funkuhr,3 Uhrzeit vom LON
+VScotHO1	K88_Confidence_Celsius_Fahrenheit~0x7788	0x7788	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Celsius,1 Fahrenheit
+VScotHO1	K8A_Confirmation_Terms_Active~0x778A	0x778A	NoConversion	R/W	1	175		NULL	VarChar	NULL	NULL	NULL	175.176	aktiv,inaktiv
+VScotHO1	K8B_ConfiEEPROM_Status~0x778B	0x778B	NoConversion	R/W	1	0		1	Int	NULL	0	0	NULL
+VScotHO1	K8C_ConfigSW_Stand_No_msb~0x778C	0x778C	NoConversion	R/W	1	0		1	Int	NULL	0	99	NULL
+VScotHO1	K8D_ConfigSW_Stand_No_lsb~0x778D	0x778D	NoConversion	R/W	1	0		1	Int	NULL	0	99	NULL
+VScotHO1	K8E_I2C_Error_EEPROM_GWG~0x778E	0x778E	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	K90_ConfiTimeconstOutsidetemperature~0x7790	0x7790	MultOffset	R/W	1	1280	ecnUnit.Minuten	10	Float	NULL	0	1990	NULL
+VScotHO1	K91_ConfAssignmentExtBA_GWG~0x7791	0x7791	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 inaktiv,1  A1/M1,2  M2,3  A1/M1 + M2
+VScotHO1	K95_Identifier_DekatelM~0x7795	0x7795	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne Vitocom 100,1 mit Vitocom 100
+VScotHO1	K95_Identifier_Vitocom100~0x7795	0x7795	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+VScotHO1	K97_Config_OutdoorTemperature~0x7797	0x7797	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	vom Sensor,vom LON uebernehmen,auf LON senden
+VScotHO1	ConfiUsageOutside_temperature~0x7797	0x7797	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 vom Sensor,1 vom LON uebernehmen,2 auf LON senden
+VScotHO1	K98_ConfigVI_Plant_number_D~0x7798	0x7798	NoConversion	R	1	1		1	Int	NULL	1	5	NULL
+VScotHO1	K98_ConfigVI_Plant_number~0x7798	0x7798	NoConversion	R/W	1	1		1	Int	NULL	1	5	NULL
+VScotHO1	K9B_ConfigFlowTemp_Target_temperature_external_V100_V333~0x779B	0x779B	NoConversion	R/W	1	0	ecnUnit.Grad C	1	Int	NULL	0	127	NULL
+VScotHO1	K9C_ConfReceiveHeartBeat~0x779C	0x779C	NoConversion	R/W	1	20		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60	keine Ueberwachung,,,,,5 Minuten,6 Minuten,7 Minuten,8 Minuten,9 Minuten,10 Minuten,11 Minuten,12 Minuten,13 Minuten,14 Minuten,15 Minuten,16 Minuten,17 Minuten,18 Minuten,19 Minuten,20 Minuten,21 Minuten,22 Minuten,23 Minuten,24 Minuten,25 Minuten,26 Minuten,27 Minuten,28 Minuten,29 Minuten,30 Minuten,31 Minuten,32 Minuten,33 Minuten,34 Minuten,35 Minuten,36 Minuten,37 Minuten,38 Minuten,39 Minuten,40 Minuten,41 Minuten,42 Minuten,43 Minuten,44 Minuten,45 Minuten,46 Minuten,47 Minuten,48 Minuten,49 Minuten,50 Minuten,51 Minuten,52 Minuten,53 Minuten,54 Minuten,55 Minuten,56 Minuten,57 Minuten,58 Minuten,59 Minuten,60 Minuten
+VScotHO1	K9F_ConfDTKMischerkreise~0x779F	0x779F	NoConversion	R/W	1	8	ecnUnit.K	1	Int	NULL	0	40	NULL
+VScotHO1	Design_Hot_water~0x8851	0x8851	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4	Speicher,Kombiwasserheizer,Kombiwasserheizer mit Komfortsensor,Kompaktgerät 80l,Kompaktgerät 260l
+VScotHO1	GWG_8853_burner_type~0x8853	0x8853	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2	einstufiger Brenner,zweistufiger Brenner,modulierender Brenner
+VScotHO1	Node_domain~0xA000	0xA000	NoConversion	R	6	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	Node_Node~0xA000	0xA000	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	Node_Subnet~0xA000	0xA000	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	Node_Participant~0xA000	0xA000	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	neuron_ID~0xA009	0xA009	NoConversion	R	6	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	vlogRPCClearMemberList~0xA009	0xA009	NoConversion	R	0		ecnUnit.Sekunden	NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_0~0xA010	0xA010	NoConversion	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_00~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_01~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_02~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_03~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_04~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_05~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_06~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_07~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_08~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_09~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_10~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_11~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_12~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_13~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_14~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Participant_list_LON_15~0xA010	0xA010	HexByte2DecimalByte	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Part_number_LON~0xA011	0xA011	HexByte2AsciiByte	R	7	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	valmRPCClearErrorHistoryTable~0xA029	0xA029	NoConversion	R/W	0			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Part_number_87c652~0xA03D	0xA03D	HexByte2AsciiByte	R	7	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Config_Function_Reset_GWG~0xA050	0xA050	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Operating_parameters_A1_M1_Function_Reset~0xA051	0xA051	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	Operating_parameters_M2_Function_Reset~0xA051	0xA051	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nciNetConfig~0xA102	0xA102	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,255	Selfbinding,Toolbinding,default
+VScotHO1	nciNetConfig1~0xA102	0xA102	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,255	Selfbinding,Toolbinding,default
+VScotHO1	nvoTimeSet_Year~0xA12B	0xA12B	NoConversion	R	2	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoTimeSet_minute~0xA12B	0xA12B	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoTimeSet_Month~0xA12B	0xA12B	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoTimeSet_second~0xA12B	0xA12B	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoTimeSet_Hour~0xA12B	0xA12B	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoTimeSet_day~0xA12B	0xA12B	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_Plant_number~0xA132	0xA132	NoConversion	R	1	1		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_Error_code~0xA132	0xA132	NoConversion	R	1	0		1	Binary	NULL	0	255	NULL
+VScotHO1	nvoAlarm_Error_manager_Participant_list~0xA132	0xA132	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	kein Fehlermanager,Geraet ist Fehlermanager
+VScotHO1	nvoAlarm_Error_manager~0xA132	0xA132	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	kein Fehlermanager,Geraet ist Fehlermanager
+VScotHO1	nvoAlarm_Year~0xA132	0xA132	NoConversion	R	2	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_identifier~0xA132	0xA132	NoConversion	R	2	0		1	Binary	NULL	0	65535	NULL
+VScotHO1	nvoAlarm_minute~0xA132	0xA132	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_Month~0xA132	0xA132	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_No_disturbed_participant~0xA132	0xA132	NoConversion	R	1	0		1	Binary	NULL	0	255	NULL
+VScotHO1	nvoAlarm_second~0xA132	0xA132	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_Hour~0xA132	0xA132	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_day~0xA132	0xA132	NoConversion	R	1	0		NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	nvoAlarm_Participant_number~0xA132	0xA132	NoConversion	R	1	0		1	Binary	NULL	0	255	NULL
+VScotHO1	nvoAlarm_Change~0xA132	0xA132	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	keine Veraenderung,Veraenderung
+VScotHO1	nvoOATemp~0xA14F	0xA14F	Div100	R	2	0		1	Float	NULL	-30	50	NULL
+VScotHO1	nvoRelayState_exhaust_HeatExchangerPumpGWG~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_burner~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_HKP1_Night_contact~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_HKP1~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_HKP2_Night_contact~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_HKP2~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_HKP3_GWG~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_HKP3_Night_contact_GWG~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_Internal_Pump~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_Pump_Charging_system~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_Collective_disturbance~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_SLP~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_UV_Heating~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_UV_DHW~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_ZP~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoRelayState_Supply_pump~0xA152	0xA152	NoConversion	R	2	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoBoilerState_BLR_value~0xA305	0xA305	Div2	R	1		ecnUnit.Prozent	0.5	Float	NULL	0	100	NULL
+VScotHO1	nvoEffectSetpt_BLR_GWG~0xA307	0xA307	Div100	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nvoEffectSetpt_BLR~0xA307	0xA307	Div100	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nviProdCmd_CFDM_state~0xA380	0xA380	NoConversion	R/W	1			NULL	VarChar	NULL	NULL	NULL	0,1,255	AUS,EIN,AUTO
+VScotHO1	nviProdCmd_CFDM_value~0xA380	0xA380	Div2	R/W	1		ecnUnit.Prozent	0.5	Float	NULL	0	100	NULL
+VScotHO1	nviApplicMode_CFDM~0xA382	0xA382	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,100,110,111,112,255	HVAC_AUTO,HVAC_HEAT,HVAC_MRNG_WRMUP,HVAC_COOL,HVAC_NIGHT_PURGE,HVAC_PRE_COOL,HVAC_OFF,HVAC_TEST,HVAC_EMERG_HEAT,HVAC_FAN_ONLY,HVAC_FREE_COOL,HVAC_ICE,HVAC_FLOW_TEMP,HVAC_SLAVE_ACTIVE,HVAC_LOW_FIRE,HVAC_HIGH_FIRE,HVAC_NUL
+VScotHO1	nviSetpoint_CFDM~0xA383	0xA383	Div100	R/W	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nviConsumerDmd_Temp_CFDM~0xA385	0xA385	Div100	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	65535	NULL
+VScotHO1	nvoPWRState_CFDM_state~0xA38F	0xA38F	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+VScotHO1	nvoPWRState_CFDM_value~0xA38F	0xA38F	Div2	R	1		ecnUnit.Prozent	0.5	Float	NULL	0	100	NULL
+VScotHO1	nvoEffectSetpt_CFDM~0xA391	0xA391	Div100	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nvoSupplyTemp_CFDM~0xA393	0xA393	Div100	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nvoProdCState_Error_CFDM~0xA395	0xA395	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	kein Fehler,Fehler
+VScotHO1	nvoProdCState_Hard_ban_CFDM~0xA395	0xA395	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	nvoProdCState_SP_CFDM~0xA395	0xA395	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	nvoProdCState_memory_CFDM~0xA395	0xA395	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+VScotHO1	nviDHWC_Setpt~0xA3C0	0xA3C0	Div100	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	90	NULL
+VScotHO1	nviDHWC_Application_Mode~0xA3C2	0xA3C2	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,255	HVAC_AUTO,HVAC_HEAT,HVAC_MRNG_WRMUP,HVAC_COOL,HVAC_NIGHT_PURGE,HVAC_PRE_COOL,HVAC_OFF,HVAC_TEST,HVAC_EMERG_HEAT,HVAC_FAN_ONLY,HVAC_FREE_COOL,HVAC_ICE,HVAC_NUL
+VScotHO1	nvoDHWC_Act_Temp~0xA3C3	0xA3C3	Div100	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nvoDHWC_Eff_Setpt~0xA3C5	0xA3C5	Div100	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+VScotHO1	nviHCC1_Application_Mode~0xA400	0xA400	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,100,110,111,112,113,255	HVAC_AUTO,HVAC_HEAT,HVAC_MRNG_WRMUP,HVAC_COOL,HVAC_NIGHT_PURGE,HVAC_PRE_COOL,HVAC_OFF,HVAC_TEST,HVAC_EMERG_HEAT,HVAC_FAN_ONLY,HVAC_FREE_COOL,HVAC_ICE,HVAC_FLOW_TEMP,HVAC_SLAVE_ACTIVE,HVAC_LOW_FIRE,HVAC_HIGH_FIRE,HVAC_HEAT_DHW,HVAC_NUL
+VScotHO1	nviHCC1_Space_Setpt~0xA401	0xA401	Div100	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	127	NULL
+VScotHO1	nviHCC1_Flow_Setpt~0xA403	0xA403	Div100	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	127	NULL
+VScotHO1	nvoHCC1_Unit_State~0xA405	0xA405	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,255	HVAC_AUTO,HVAC_HEAT,HVAC_MRNG_WRMUP,HVAC_COOL,HVAC_NIGHT_PURGE,HVAC_PRE_COOL,HVAC_OFF,HVAC_TEST,HVAC_EMERG_HEAT,HVAC_FAN_ONLY,HVAC_FREE_COOL,HVAC_ICE,HVAC_NUL
+VScotHO1	nvoHCC1_Eff_Room_Setpt~0xA406	0xA406	Div100	R	2		ecnUnit.Grad C	1	Float	NULL	0	35	NULL
+VScotHO1	nviHCC2_Application_Mode~0xA440	0xA440	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,110,111,112,113,255	HVAC_AUTO,HVAC_HEAT,HVAC_MRNG_WRMUP,HVAC_COOL,HVAC_NIGHT_PURGE,HVAC_PRE_COOL,HVAC_OFF,HVAC_TEST,HVAC_EMERG_HEAT,HVAC_FAN_ONLY,HVAC_FREE_COOL,HVAC_ICE,HVAC_SLAVE_ACTIVE,HVAC_LOW_FIRE,HVAC_HIGH_FIRE,HVAC_HEAT_DHW,HVAC_NUL
+VScotHO1	nviHCC2_Space_Setpt~0xA441	0xA441	Div100	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	127	NULL
+VScotHO1	nviHCC2_Flow_Setpt~0xA443	0xA443	Div100	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	127	NULL
+VScotHO1	nvoHCC2_Unit_State~0xA445	0xA445	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,255	HVAC_AUTO,HVAC_HEAT,HVAC_MRNG_WRMUP,HVAC_COOL,HVAC_NIGHT_PURGE,HVAC_PRE_COOL,HVAC_OFF,HVAC_TEST,HVAC_EMERG_HEAT,HVAC_FAN_ONLY,HVAC_FREE_COOL,HVAC_ICE,HVAC_NUL
+VScotHO1	nvoHCC2_Eff_Room_Setpt~0xA446	0xA446	Div100	R	2		ecnUnit.Grad C	1	Float	NULL	0	35	NULL
+VScotHO1	VSKO_Scot_P12_400_C	400C	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+VScotHO1	Database_version_For_export	Databa	NoConversion	R	5	1.0.0		NULL	NText	NULL	NULL	NULL	NULL
+VScotHO1	ecn_Status_Event_Type	ecnSta	NoConversion	R	0			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	ecnStatusEventType~Undefined,ecnStatusEventType~OK,ecnStatusEventType~Warning,ecnStatusEventType~Error
+VScotHO1	ecnsys_Event_Type_Error	Error	NoConversion	R	90			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ecnsys_Event_Type_Error_index	ErrorI	NoConversion	R	10			NULL	Binary	NULL	NULL	NULL	NULL
+VScotHO1	ecnsys_Event_Type_Error_Notification	ErrorN	NoConversion	R	NULL			NULL	VarChar	NULL	NULL	NULL	NULL	e-ControlNet System Parameter
+VScotHO1	Switching_times_A1M1_HK	Schalt	NoConversion	R/W	56	0x30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+VScotHO1	Switching_times_A1M1_DHW	Schalt	NoConversion	R/W	56	0x2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+VScotHO1	Switching_times_A1M1_ZP	Schalt	NoConversion	R/W	56	0x2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+VScotHO1	Switching_times_M2_HK	Schalt	NoConversion	R/W	56	0x30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+VScotHO1	Switching_times_M2_DHW	Schalt	NoConversion	R/W	56	0x2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+VScotHO1	Switching_times_M2_ZP	Schalt	NoConversion	R/W	56	0x2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten

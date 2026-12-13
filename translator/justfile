@@ -44,3 +44,7 @@ translate:
 # Report untranslated tokens by comparing input and translated Excel files
 report:
     {{python}} viessmann_translate.py --report-only
+
+# Export every sheet of the translated Excel file to ../translated-plain-text/
+export-text:
+    {{python}} export_sheets_to_text.py

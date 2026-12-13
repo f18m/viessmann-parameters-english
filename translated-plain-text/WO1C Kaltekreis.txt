@@ -1,0 +1,18 @@
+
+Pos. 	Description	Optolink-Switch command
+A 	Vorlauftemperatur Sekundärkreis in °C	0xB402, 3, 'b:0:1', 0.1, True
+B 	Heißgastemperatur in °C	0xB40A, 3, 0.1, 'b:0:1', True
+C 	Verflüssigungsdruck in bar(a)	0xB411, 3, 0.1, 'b:0:1', True
+D 	Nur Vitocal 300-G/333-G: Verdichterleistung in %	0xB423, 2, 1, False
+E 	Sauggastemperatur in °C	0xB409, 3, 0.1, 'b:0:1', True
+F 	Sauggasdruck in bar(a) Wert unterstrichen: Druckregelung des Sauggases ist aktiv. Die Druckregelung erfolgt über die Öffnungsweite des elektronischen Expansionsventils und über die Drehzahl der Primärpumpe.	0xB410, 3, 0.1, 'b:0:1', True
+G 	Vorlauftemperatur Primärkreis in °C	0xB400, 3, 'b:0:1', 0.1, True
+H 	Drehzahl Primärpumpe in %	0xB420, 2, 1, False
+K 	„t0:“ Verdampfungstemperatur in °C	0xB407, 3, 'b:0:1',0.1, True
+L 	Rücklauftemperatur Primärkreis in °C	0xB401, 3, 'b:0:1', 0.1, True
+M 	Sollwert Sauggasüberhitzung in K Wert weiß hinterlegt. Sauggasüberhitzung in K Wert unterstrichen: Überhitzungsregelung des Sauggases aktiv	Sollwert: 0xB40B, 3, 0.1, 'b:0:1', True Akt.Wert: E-K 
+N 	Öffnungsweite des elektronischen Expansionsventils in %	0xB424, 2, 1, False
+O 	Flüssiggastemperatur in °C	0xB404, 3, 0.1, 'b:0:1', True
+P 	Rücklauftemperatur Sekundärkreis in °C	0xB403, 3, 'b:0:1', 0.1, True
+Q 	„tc:“ Verflüssigungstemperatur in °C	0xB408, 3, 0.1, 'b:0:1', True
+R	Drehzahl Sekundärpumpe in %	0xB421, 2, 1, False

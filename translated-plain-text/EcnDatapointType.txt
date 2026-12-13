@@ -1,0 +1,400 @@
+Name	Descr	Address
+ecn_Status_Data_Point		ecnStatusDataPoint
+viessmann_datapointtype_name_V200GW1	Allgemeine Produktbeschreibung: Vitotronic 200 GW1	V200GW1
+viessmann_datapointtype_name_V300GW2	Allgemeine Produktbeschreibung: Vitotronic 300 GW2	V300GW2
+viessmann_datapointtype_name_V050HK1M	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer für die Montage an Viessmann Mischern.	V050HK1M
+viessmann_datapointtype_name_V100GC1	Allgemeine Produktbeschreibung: Vitotronic 100 GC1	V100GC1
+viessmann_datapointtype_name_MBus_Techem_05	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_05
+viessmann_datapointtype_name_V050HK1W	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung.	V050HK1W
+viessmann_datapointtype_name_MBus_Pollu_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Therm Typ B501, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_01
+viessmann_datapointtype_name_MBus_Kampstrup_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Kampstrup, Typ 401, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_KampStrup_01
+viessmann_datapointtype_name_MBus_ABB_02_S02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma ABB, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_ABB_02_S02
+viessmann_datapointtype_name_MBus_Siemens_03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Siemens, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Siemens_03
+viessmann_datapointtype_name_Vitocom300		Vitocom300
+viessmann_datapointtype_name_V333MW1	Allgemeine Produktbeschreibung: Vitotronic 333 MW1	V333MW1
+viessmann_datapointtype_name_MBus_Siemens_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Siemens, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Siemens_01
+viessmann_datapointtype_name_V_Pend_HC2		VPendHC2
+viessmann_datapointtype_name_V_Pend_HO1		VPendHO1
+viessmann_datapointtype_name_DEKATEL_F_R1_ETCPU	Allgemeine Produktbeschreibung: Dekatel-F (Direktfax)	DEKATEL_F_R1_ETCPU
+viessmann_datapointtype_name_DEKATEL_F_R1	Allgemeine Produktbeschreibung: Dekatel-F (Direktfax)	DEKATEL_F_R1
+viessmann_datapointtype_name_V150KB1	Allgemeine Produktbeschreibung: Vitotronic 150 KB1 Waermebedarfsgefuehrte, digitale Kesselkreisregelung, für 1 Heizkreis ohne Mischer	V150KB1
+viessmann_datapointtype_name_MBus_LUG_04	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis + Gyr GmbH, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04
+viessmann_datapointtype_name_V050HK3W	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung.	V050HK3W
+viessmann_datapointtype_name_V100KC2	Allgemeine Produktbeschreibung: Vitotronic 100 KC2 Digitale Kesselregelung	V100KC2
+viessmann_datapointtype_name_V200KW2	Allgemeine Produktbeschreibung: Vitotronic 200 KW2 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 1 Heizkreis mit Mischer	V200KW2
+viessmann_datapointtype_name_DEKATEL_F	Allgemeine Produktbeschreibung: Dekatel-F (Fax über Telebox 400)	DEKATEL_F
+viessmann_datapointtype_name_DEKATEL_F_ETCPU	Allgemeine Produktbeschreibung: Dekatel-F (Fax über Telebox 400))	DEKATEL_F_ETCPU
+viessmann_datapointtype_name_DEKATEL_F_I	Allgemeine Produktbeschreibung: Dekatel-F (Exportgerät für Italien)	DEKATEL_F_I
+viessmann_datapointtype_name_DEKATEL_F_A	Allgemeine Produktbeschreibung: Dekatel-F (Exportgerät für Österreich)	DEKATEL_F_A
+viessmann_datapointtype_name_DEKATEL_F_CH	Allgemeine Produktbeschreibung: Dekatel-F (Exportgerät für die Schweiz)	DEKATEL_F_CH
+viessmann_datapointtype_name_GWG_BT2	Allgemeine Produktbeschreibung: Gaswandgeraet mit Bedienteil BT2 und Feuerungsautomat LGM29, alle Software-Indizes	GWG_BT2
+viessmann_datapointtype_name_GWG_VWMS_00	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES im Wandmontagesockel WMS und Feuerungsautomat LGM29, ab Softwareindex 0	GWG_VWMS_00
+viessmann_datapointtype_name_GWG_VBT2_00	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BT2 und Feuerungsautomat LGM29, ab Softwareindex 0 Technische Produktbeschreibung: Konstantregelung	GWG_VBT2_00
+viessmann_datapointtype_name_GWG_VBES_03	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES und Feuerungsautomat LGM29, ab Softwareindex 03	GWG_VBES_03
+viessmann_datapointtype_name_GWG_VBES_21	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES und Feuerungsautomat LGM29, ab Softwareindex 21	GWG_VBES_21
+viessmann_datapointtype_name_GWG_VBES_35	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES und Feuerungsautomat LGM29, ab Softwareindex 35	GWG_VBES_35
+viessmann_datapointtype_name_GWG_VBT2_03	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BT2 und Feuerungsautomat LGM29, ab Softwareindex 03 Technische Produktbeschreibung: Konstantregelung	GWG_VBT2_03
+viessmann_datapointtype_name_GWG_VBEM_36	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BEM und Feuerungsautomat LGM29, ab Softwareindex 36	GWG_VBEM_36
+viessmann_datapointtype_name_GWG_VBEM_21	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BEM und Feuerungsautomat LGM29, ab Softwareindex 21	GWG_VBEM_21
+viessmann_datapointtype_name_V300KW3	Allgemeine Produktbeschreibung: Vitotronic 300 KW3 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 2 Heizkreisen mit Mischer	V300KW3
+viessmann_datapointtype_name_GWG_VWMS_03	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES im Wandmontagesockel WMS und Feuerungsautomat LGM29,ab Softwareindex 03	GWG_VWMS_03
+viessmann_datapointtype_name_GWG_VBES_36	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES und Feuerungsautomat LGM29, ab Softwareindex 36	GWG_VBES_36
+viessmann_datapointtype_name_GWG_VBT2_36	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BT2 und Feuerungsautomat LGM29, ab Softwareindex 36 Technische Produktbeschreibung: Konstantregelung	GWG_VBT2_36
+viessmann_datapointtype_name_GWG_VWMS_36	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES im Wandmontagesockel WMS und Feuerungsautomat LGM29, ab Softwareindex 36	GWG_VWMS_36
+viessmann_datapointtype_name_GWG_VWMS_35	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES im Wandmontagesockel WMS und Feuerungsautomat LGM29, ab Softwareindex 35	GWG_VWMS_35
+viessmann_datapointtype_name_GWG_VBEM_35	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BEM und Feuerungsautomat LGM29, ab Softwareindex 35	GWG_VBEM_35
+viessmann_datapointtype_name_GWG_VWMS_21	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES im Wandmontagesockel WMS und Feuerungsautomat LGM29, ab Softwareindex 21	GWG_VWMS_21
+viessmann_datapointtype_name_GWG_VBT2_21	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BT2 und Feuerungsautomat LGM29, ab Softwareindex 21 Technische Produktbeschreibung: Konstantregelung	GWG_VBT2_21
+viessmann_datapointtype_name_GWG_VBT2_35	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BT2 und Feuerungsautomat LGM29, ab Softwareindex 35 Technische Produktbeschreibung: Konstantregelung	GWG_VBT2_35
+viessmann_datapointtype_name_GWG_VBEM_03	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BEM und Feuerungsautomat LGM29, ab Softwareindex 03	GWG_VBEM_03
+viessmann_datapointtype_name_MBus_Schlumberger_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Schlumberger, Typ CF50, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Schlumberger_01
+viessmann_datapointtype_name_V_Dens_HC1		VDensHC1
+viessmann_datapointtype_name_MBus_Techem_03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_03
+viessmann_datapointtype_name_HV_V050HK1S_A	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_A
+viessmann_datapointtype_name_V200KW1	Allgemeine Produktbeschreibung: Vitotronic 200 KW1 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer	V200KW1
+viessmann_datapointtype_name_HV_V050HK1M	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M
+viessmann_datapointtype_name_Decammatic_HK1_9	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 09 am Viessmann-2-Draht-Bus	Dekamatik_HK1_9
+viessmann_datapointtype_name_Decammatic_HK2_8	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 08 am Viessmann-2-Draht-Bus	Dekamatik_HK2_8
+viessmann_datapointtype_name_V_Dens_HO1		VDensHO1
+viessmann_datapointtype_name_V_Dens_HC2		VDensHC2
+viessmann_datapointtype_name_Decammatic_HK2_A	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 10 am Viessmann-2-Draht-Bus	Dekamatik_HK2_A
+viessmann_datapointtype_name_Decammatic_HK1_B	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 11 am Viessmann-2-Draht-Bus	Dekamatik_HK1_B
+viessmann_datapointtype_name_Decammatic_HK1_6	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 06 am Viessmann-2-Draht-Bus	Dekamatik_HK1_6
+viessmann_datapointtype_name_Decammatic_HK1_8	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 08 am Viessmann-2-Draht-Bus	Dekamatik_HK1_8
+viessmann_datapointtype_name_Decammatic_HK1_A	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 10 am Viessmann-2-Draht-Bus	Dekamatik_HK1_A
+viessmann_datapointtype_name_Decammatic_HK1_5	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 05 am Viessmann-2-Draht-Bus	Dekamatik_HK1_5
+viessmann_datapointtype_name_Decammatic_HK1_7	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 07 am Viessmann-2-Draht-Bus	Dekamatik_HK1_7
+viessmann_datapointtype_name_Decammatic_HK2_7	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 07 am Viessmann-2-Draht-Bus	Dekamatik_HK2_7
+viessmann_datapointtype_name_Decammatic_HK2_9	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 09 am Viessmann-2-Draht-Bus	Dekamatik_HK2_9
+viessmann_datapointtype_name_Decammatic_HK2_5	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 05 am Viessmann-2-Draht-Bus	Dekamatik_HK2_5
+viessmann_datapointtype_name_Decammatic_HK1	Allgemeine Produktbeschreibung: Dekamatik-HK1 als Teilnehmer 04 am Viessmann-2-Draht-Bus	Dekamatik_HK1
+viessmann_datapointtype_name_Decammatic_HK2_B	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 11 am Viessmann-2-Draht-Bus	Dekamatik_HK2_B
+viessmann_datapointtype_name_Decammatic_HK2_6	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 06 am Viessmann-2-Draht-Bus	Dekamatik_HK2_6
+viessmann_datapointtype_name_HV_V050HK1W	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W
+viessmann_datapointtype_name_GWG_VBEM_00	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BEM und Feuerungsautomat LGM29, ab Softwareindex 0	GWG_VBEM_00
+viessmann_datapointtype_name_V333MW2	Allgemeine Produktbeschreibung: Vitotronic 333 MW2 (Kaskadenregelung für Wandgeräte)	V333MW2
+viessmann_datapointtype_name_HV_V100GC1	Allgemeine Produktbeschreibung: Vitotronic 100 GC1 über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V100GC1
+viessmann_datapointtype_name_HV_V050HK1S	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S
+viessmann_datapointtype_name_MBus_ABB_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma ABB, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_ABB_02
+viessmann_datapointtype_name_HV_V050HK3S_5	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_5
+viessmann_datapointtype_name_HV_V050HK1S_6	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_6
+viessmann_datapointtype_name_HV_V050HK3W	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W
+viessmann_datapointtype_name_HV_V050HK3S	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S
+viessmann_datapointtype_name_HV_V050HK1S_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_9
+viessmann_datapointtype_name_HV_V050HK1M_6	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_6
+viessmann_datapointtype_name_HV_V050HK1W_6	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_6
+viessmann_datapointtype_name_HV_V050HK1S_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_8
+viessmann_datapointtype_name_HV_V050HK3W_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_9
+viessmann_datapointtype_name_HV_V100GC1_3	Allgemeine Produktbeschreibung: Vitotronic 100 GC1 über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V100GC1_3
+viessmann_datapointtype_name_HV_V050HK3S_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_8
+viessmann_datapointtype_name_HV_V050HK1W_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_8
+viessmann_datapointtype_name_HV_V050HK3S_6	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_6
+viessmann_datapointtype_name_HV_V050HK3S_B	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_B
+viessmann_datapointtype_name_HV_V050HK1M_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_7
+viessmann_datapointtype_name_HV_V050HK3W_5	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_5
+viessmann_datapointtype_name_HV_V050HK3S_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_7
+viessmann_datapointtype_name_HV_V050HK1M_A	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_A
+viessmann_datapointtype_name_HV_V050HK3W_6	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_6
+viessmann_datapointtype_name_HV_V050HK1W_5	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_5
+viessmann_datapointtype_name_HV_V050HK3S_A	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_A
+viessmann_datapointtype_name_HV_V050HK1M_B	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_B
+viessmann_datapointtype_name_HV_V050HK1S_B	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_B
+viessmann_datapointtype_name_HV_V050HK1M_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_9
+viessmann_datapointtype_name_HV_V050HK1S_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_7
+viessmann_datapointtype_name_HV_V050HK1M_5	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_5
+viessmann_datapointtype_name_HV_V050HK1W_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_9
+viessmann_datapointtype_name_Decammatic_M2_3		Dekamatik_M2_3
+viessmann_datapointtype_name_HV_V050HK3W_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_7
+viessmann_datapointtype_name_HV_V050HK3S_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3S_9
+viessmann_datapointtype_name_HV_V050HK1W_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_7
+viessmann_datapointtype_name_HV_V050HK3W_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_8
+viessmann_datapointtype_name_HV_V050HK1W_B	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_B
+viessmann_datapointtype_name_HV_V050HK1W_A	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1W_A
+viessmann_datapointtype_name_HV_V050HK1S_5	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1S_5
+viessmann_datapointtype_name_HV_V050HK3W_B	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_B
+viessmann_datapointtype_name_HV_V050HK1M_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK1M_8
+viessmann_datapointtype_name_HV_V050HK3W_A	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V050HK3W_A
+viessmann_datapointtype_name_GWG_VBES_00	Allgemeine Produktbeschreibung: Gaswandgerät mit VR20 Regelung, Bedienteil BES und Feuerungsautomat LGM29, ab Softwareindex 0	GWG_VBES_00
+viessmann_datapointtype_name_MBus_Schlumberger_01_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Schlumberger, Typ CF50, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Schlumberger_01_S01
+viessmann_datapointtype_name_MBus_Schlumberger_01_S02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Schlumberger, Typ CF50, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Schlumberger_01_S02
+viessmann_datapointtype_name_MBus_ABB_02_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma ABB, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_ABB_02_S01
+viessmann_datapointtype_name_MBus_Siemens_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Siemens, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Siemens_02
+viessmann_datapointtype_name_MBus_Schlumberger_01_S03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Schlumberger, Typ CF50, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Schlumberger_01_S03
+viessmann_datapointtype_name_MBus_Techem_02_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_02_S01
+viessmann_datapointtype_name_V_Scot_HC2		VScotHC2
+viessmann_datapointtype_name_V_Plus_HC2		VPlusHC2
+viessmann_datapointtype_name_V_Plus_HO1		VPlusHO1
+viessmann_datapointtype_name_V_Scot_HC1		VScotHC1
+viessmann_datapointtype_name_V_Plus_HC1		VPlusHC1
+viessmann_datapointtype_name_V_Scot_HO1		VScotHO1
+viessmann_datapointtype_name_MBus_Techem_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_01
+viessmann_datapointtype_name_VCOM100_DEKM_R1	Allgemeine Produktbeschreibung: Vitocom 100 Release 1999	VCOM100_DEKM_R1
+viessmann_datapointtype_name_VCOM100_DEKM_R2	Allgemeine Produktbeschreibung: Vitocom 100 Release 2001 Technische Produktbeschreibung: mit Calllback-Funktion	VCOM100_DEKM_R2
+viessmann_datapointtype_name_DEKATEL_M	Allgemeine Produktbeschreibung: Dekatel-M	DEKATEL_M
+viessmann_datapointtype_name_DEKATEL_M_A	Allgemeine Produktbeschreibung: Dekatel-M (A)	DEKATEL_M_A
+viessmann_datapointtype_name_DEKATEL_M_CH	Allgemeine Produktbeschreibung: Dekatel-M (CH)	DEKATEL_M_CH
+viessmann_datapointtype_name_VCOM300_DEKF_R2	Allgemeine Produktbeschreibung: Vitocom 300 FA2	VCOM300_DEKF_R2
+viessmann_datapointtype_name_MBus_Calec_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Calec_01
+viessmann_datapointtype_name_MBus_ABB_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma ABB, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_ABB_01
+viessmann_datapointtype_name_MBus_LUG_04_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S01
+viessmann_datapointtype_name_MBus_Techem_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_02
+viessmann_datapointtype_name_Decammatic_M2		Dekamatik_M2
+viessmann_datapointtype_name_Decammatic_E		Dekamatik_E
+viessmann_datapointtype_name_HV_V300KW3	Allgemeine Produktbeschreibung: Vitotronic 300 KW3 über Viessmann-2-Draht-Bus an Vitocom 300 FA2	HV_V300KW3
+viessmann_datapointtype_name_Decammatic_M1		Dekamatik_M1
+viessmann_datapointtype_name_Solartrol_M		Solartrol_M
+viessmann_datapointtype_name_HV_GWG		HV_GWG
+viessmann_datapointtype_name_Decammatic_HK2	Allgemeine Produktbeschreibung: Dekamatik-HK2 als Teilnehmer 04 am Viessmann-2-Draht-Bus	Dekamatik_HK2
+viessmann_datapointtype_name_VCOM300_ETCPU	Allgemeine Produktbeschreibung: Vitocom 300 FA2 (Ersatzteil) mit Sachnummer 7405 111	VCOM300_ETCPU
+viessmann_datapointtype_name_VCOM100_DEKM_R3	Allgemeine Produktbeschreibung: Vitocom 100 Release 2003 Technische Produktbeschreibung: mit Calllback-Funktion	VCOM100_DEKM_R3
+viessmann_datapointtype_name_V_Pend_HC1		VPendHC1
+viessmann_datapointtype_name_VCOM100_DEKM_R1_EXP		VCOM100_DEKM_R1_EXP
+viessmann_datapointtype_name_VCOM300_ETCPU2	Allgemeine Produktbeschreibung: Vitocom 300 FA2 (Ersatzteil) mit Sachnummer 7818 844	VCOM300_ETCPU2
+viessmann_datapointtype_name_VCOM300_ETCPU3	Allgemeine Produktbeschreibung: Vitocom 300 FA2 (Ersatzteil) mit Sachnummer 7415 228	VCOM300_ETCPU3
+viessmann_datapointtype_name_VCOM300_ETCPU4	Allgemeine Produktbeschreibung: Vitocom 300 FA2 (Ersatzteil) mit Sachnummer 7178 188	VCOM300_ETCPU4
+viessmann_datapointtype_name_MBus_LUG_04_S02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S02
+viessmann_datapointtype_name_MBus_Techem_04_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_04_S01
+viessmann_datapointtype_name_MBus_Techem_04	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_04
+viessmann_datapointtype_name_V300KW3_5	Allgemeine Produktbeschreibung: Vitotronic 300 KW3 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 2 Heizkreisen mit Mischer Technische Produktbeschreibung: Vitotronic 300 KW3 Softwarestand 5 (mit Anbindung Vitosolic 100/200 über KM-Bus), kein Unterschied der Daten zu Softwarestand 4	V300KW3_5
+viessmann_datapointtype_name_V200KW2_4	Allgemeine Produktbeschreibung: Vitotronic 200 KW2 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 1 Heizkreis mit Mischer Technische Produktbeschreibung: Vitotronic 200 KW2 Softwarestand 4 (mit Anbindung Vitosolic 100/200 über KM-Bus)	V200KW2_4
+viessmann_datapointtype_name_V150KB1_5	Allgemeine Produktbeschreibung: Vitotronic 150 KB1 Waermebedarfsgefuehrte, digitale Kesselkreisregelung, für 1 Heizkreis ohne Mischer Technische Produktbeschreibung: Vitotronic 150 KB1 Softwarestand 5 (mit Anbindung Vitosolic 100/200 über KM-Bus), kein Unterschied der Daten zu Softwarestand 4	V150KB1_5
+viessmann_datapointtype_name_V300KW3_4	Allgemeine Produktbeschreibung: Vitotronic 300 KW3 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 2 Heizkreisen mit Mischer Technische Produktbeschreibung: Vitotronic 300 KW3 Softwarestand 4 (mit Anbindung Vitosolic 100/200 über KM-Bus)	V300KW3_4
+viessmann_datapointtype_name_V150KB1_4	Allgemeine Produktbeschreibung: Vitotronic 150 KB1 Waermebedarfsgefuehrte, digitale Kesselkreisregelung, für 1 Heizkreis ohne Mischer Technische Produktbeschreibung: Vitotronic 150 KB1 Softwarestand 4 (mit Anbindung Vitosolic 100/200 über KM-Bus)	V150KB1_4
+viessmann_datapointtype_name_V200KW1_5	Allgemeine Produktbeschreibung: Vitotronic 200 KW1 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer Technische Produktbeschreibung: Vitotronic 200 KW1 Softwarestand 5 (mit Anbindung Vitosolic 100/200 über KM-Bus), kein Unterschied der Daten zu Softwarestand 4	V200KW1_5
+viessmann_datapointtype_name_V200KW1_4	Allgemeine Produktbeschreibung: Vitotronic 200 KW1 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer Technische Produktbeschreibung: Vitotronic 200 KW1 Softwarestand 4 (mit Anbindung Vitosolic 100/200 über KM-Bus)	V200KW1_4
+viessmann_datapointtype_name_V200KW2_5	Allgemeine Produktbeschreibung: Vitotronic 200 KW2 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 1 Heizkreis mit Mischer Technische Produktbeschreibung: Vitotronic 200 KW2 Softwarestand 5 (mit Anbindung Vitosolic 100/200 über KM-Bus), kein Unterschied der Daten zu Softwarestand 4	V200KW2_5
+viessmann_datapointtype_name_V150KB1_6	Allgemeine Produktbeschreibung: Vitotronic 150 KB1 oder KB2 Waermebedarfsgefuehrte, digitale Kesselkreisregelung, für 1 Heizkreis ohne Mischer Technische Produktbeschreibung: Vitotronic 150 KB1 oder KB2 Softwarestand 6 (mit Anbindung Anschlußerweiterung 0-10V über KM-Bus)	V150KB1_6
+viessmann_datapointtype_name_V200KW1_6	Allgemeine Produktbeschreibung: Vitotronic 200 KW1  oder KW4 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer Technische Produktbeschreibung: Vitotronic 200 KW1 oder KW5 Softwarestand 6 (mit Anbindung Anschlußerweiterung 0-10V über KM-Bus)	V200KW1_6
+viessmann_datapointtype_name_V100KC2_6	Allgemeine Produktbeschreibung: Vitotronic 100 KC2 Digitale Kesselregelung	V100KC2_6
+viessmann_datapointtype_name_V300KW3_6	Allgemeine Produktbeschreibung: Vitotronic 300 KW3 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 2 Heizkreisen mit Mischer Technische Produktbeschreibung: Vitotronic 300 KW3 Softwarestand 6 (mit Anbindung Anschlußerweiterung 0-10V über KM-Bus)	V300KW3_6
+viessmann_datapointtype_name_V200KW2_6	Allgemeine Produktbeschreibung: Vitotronic 200 KW2 oder KW5 Witterungsgeführte, digitale Kessel- und Heizkreisregelung, für 1 Heizkreis ohne Mischer und 1 Heizkreis mit Mischer Technische Produktbeschreibung: Vitotronic 200 KW2 oder KW5 Softwarestand 6 (mit Anbindung Anschlußerweiterung 0-10V über KM-Bus)	V200KW2_6
+viessmann_datapointtype_name_V050HK1M_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer für die Montage an Viessmann Mischern. Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V050HK1M_7
+viessmann_datapointtype_name_V050HK1M_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer für die Montage an Viessmann Mischern. Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung optional)	V050HK1M_8
+viessmann_datapointtype_name_V050HK1M_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK1M - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer für die Montage an Viessmann Mischern. Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung optional, neue Codierungen F8 bis FB)	V050HK1M_9
+viessmann_datapointtype_name_MBus_LUG_04_S03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S03
+viessmann_datapointtype_name_V_Plus_HC2_4	Technische Produktbeschreibung: ab Softwareindex 4	VPlusHC2_4
+viessmann_datapointtype_name_V_Dens_HC2_4	Technische Produktbeschreibung: ab Softwareindex 4	VDensHC2_4
+viessmann_datapointtype_name_V_Pend_HO1_4	Technische Produktbeschreibung: ab Softwareindex 4	VPendHO1_4
+viessmann_datapointtype_name_V_Pend_HC2_4	Technische Produktbeschreibung: ab Softwareindex 4	VPendHC2_4
+viessmann_datapointtype_name_V_Dens_HO1_4	Technische Produktbeschreibung: ab Softwareindex 4	VDensHO1_4
+viessmann_datapointtype_name_V_Pend_HC1_4	Technische Produktbeschreibung: ab Softwareindex 4	VPendHC1_4
+viessmann_datapointtype_name_V_Scot_HC2_4	Technische Produktbeschreibung: ab Softwareindex 4	VScotHC2_4
+viessmann_datapointtype_name_V_Dens_HC1_4	Technische Produktbeschreibung: ab Softwareindex 4	VDensHC1_4
+viessmann_datapointtype_name_V_Scot_HO1_4	Technische Produktbeschreibung: ab Softwareindex 4	VScotHO1_4
+viessmann_datapointtype_name_V_Plus_HO1_4	Technische Produktbeschreibung: ab Softwareindex 4	VPlusHO1_4
+viessmann_datapointtype_name_V_Plus_HC1_4	Technische Produktbeschreibung: ab Softwareindex 4	VPlusHC1_4
+viessmann_datapointtype_name_V_Scot_HC1_4	Technische Produktbeschreibung: ab Softwareindex 4	VScotHC1_4
+viessmann_datapointtype_name_MBus_NZR_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma NZR, anschließbar an die MBus-Erweiterung der Vitocom 300An den Ports des IC-M2 können bis zu zwei Impulsgeber gleichzeitig angeschlossen werden. Alternativ kann das Impulsspeichermodul im Tarifmodus betrieben werden. Ein potentialfreies Tarifumschaltsignal wird dazu an Port 2 angeschlossen.Beim IC-M2 kann jeder Port (bzw. Haupt- und Nebentarif-Stand) über eine eigene MBus Primär- und Sekundäradresse angesprochen werden. Der IC-M2 verhält sich also wie zwei eigenständige MBus Slaves.Ein weiteres Merkmal des IC-M2 ist die Stichtagsfunktion. Der Anwender kann für beide Kanäle gleichzeitig einen jährlichen Stichtag setzen. Über die integrierte Echtzeituhr mit Kalenderfunktion werden dann die aktuellen Zählerstände am konfigurierten Datum um 00:00 Uhr (Tageswechsel zum Stichtagsdatum) gesondert abgespeichert. Das Stichtagsdatum kann nachträglich verändert werden, ohne dass die bis dahin gültigen Stichtagszählerstände verloren gehen.	MBus_NZR_01
+viessmann_datapointtype_name_MBus_LUG_04_S04	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S04
+viessmann_datapointtype_name_Vitocom300_10	Technische Produktbeschreibung: Vitocom 300 FA3, FI1, FE1 mit einem 3er Betriebssystem und mit einer Anwendung ab Version 3.00	Vitocom300_10
+viessmann_datapointtype_name_MBus_Pollu_01_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Therm Typ QN 150, Variante von B501, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_01_S01
+viessmann_datapointtype_name_MBus_LUG_04_S05	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S05
+viessmann_datapointtype_name_MBus_LUG_04_S06	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S06
+viessmann_datapointtype_name_MBus_NZR_01_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma NZR, anschließbar an die MBus-Erweiterung der Vitocom 300An den Ports des IC-M2 können bis zu zwei Impulsgeber gleichzeitig angeschlossen werden. Alternativ kann das Impulsspeichermodul im Tarifmodus betrieben werden. Ein potentialfreies Tarifumschaltsignal wird dazu an Port 2 angeschlossen.Beim IC-M2 kann jeder Port (bzw. Haupt- und Nebentarif-Stand) über eine eigene MBus Primär- und Sekundäradresse angesprochen werden. Der IC-M2 verhält sich also wie zwei eigenständige MBus Slaves.Ein weiteres Merkmal des IC-M2 ist die Stichtagsfunktion. Der Anwender kann für beide Kanäle gleichzeitig einen jährlichen Stichtag setzen. Über die integrierte Echtzeituhr mit Kalenderfunktion werden dann die aktuellen Zählerstände am konfigurierten Datum um 00:00 Uhr (Tageswechsel zum Stichtagsdatum) gesondert abgespeichert. Das Stichtagsdatum kann nachträglich verändert werden, ohne dass die bis dahin gültigen Stichtagszählerstände verloren gehen.	MBus_NZR_01_S01
+viessmann_datapointtype_name_MBus_Metrona_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Metrona, anschließbar an die MBus-Erweiterung der Vitocom 300Produkt ist mit MBus-Zähler der Fa. Siemens, Typ 2WR5 verwandt.	MBus_Metrona_01
+viessmann_datapointtype_name_VBC550S	Allgemeine Produktbeschreibung: Vitolig Scheitholzkessel	VBC550S
+viessmann_datapointtype_name_VBC550P	Allgemeine Produktbeschreibung: Vitolig Pelletkessel	VBC550P
+viessmann_datapointtype_name_MBus_Calec_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Calec, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Calec_02
+viessmann_datapointtype_name_MBus_Amtron_X50_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Aquametro AG, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_AmtronX50_01
+viessmann_datapointtype_name_MBus_Pollu_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Typ PolluCom E, PolluStat E & PolluTherm, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_02
+viessmann_datapointtype_name_MBus_Viterra_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma viterra Energy Services, Typ sensonic II und istameter III, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Viterra_01
+viessmann_datapointtype_name_VCOM300_X_Market_manager		VCOM300_X_Marktmanager
+viessmann_datapointtype_name_MBus_Schlumberger_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Schlumberger, Typ CF51, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Schlumberger_02
+viessmann_datapointtype_name_MBus_Viterra_01_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma viterra Energy Services, Typ sensonic II und istameter III, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Viterra_01_S01
+viessmann_datapointtype_name_VBC700_BW_DHW	Allgemeine Produktbeschreibung: Vitocal-G Technische Produktbeschreibung: Vitocal-G	VBC700_BW_WW
+viessmann_datapointtype_name_Vitocom300_LAN	Technische Produktbeschreibung: Vitocom 300 FA5, FI2, GP2 und LAN2 mit Ethernet-Anschluss	Vitocom300_LAN
+viessmann_datapointtype_name_Vitocom200_LAN	Technische Produktbeschreibung: Vitocom 200 FA4, GP1 und LAN1 mit Ethernet-Anschluss	Vitocom200_LAN
+viessmann_datapointtype_name_MBus_Pollu_01_S02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Therm Typ QN 150, Variante von B501, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_01_S02
+viessmann_datapointtype_name_MBus_EE_01	Allgemeine Produktbeschreibung: M-Bus-Zähler für elektrische Energie, Firma Nordwestdeutsche Zählerrevision, Typ DHZ, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_EE_01
+viessmann_datapointtype_name_MBus_EE_02	Allgemeine Produktbeschreibung: M-Bus-Zähler für elektrische Energie, Firma Nordwestdeutsche Zählerrevision, Typ DHZ, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_EE_02
+viessmann_datapointtype_name_MBus_Engelmann_sensor_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Engelmann Wärmezähler GmbH, Typ SensoStar, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_EngelmannSenso_01
+viessmann_datapointtype_name_MBus_Pollu_03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Typ PolluComE, Qn 2,5, Fa. Sensus, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_03
+viessmann_datapointtype_name_MBus_NZR_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma NZR, anschließbar an die MBus-Erweiterung der Vitocom 300An den Ports des IC-M2 können bis zu zwei Impulsgeber gleichzeitig angeschlossen werden. Alternativ kann das Impulsspeichermodul im Tarifmodus betrieben werden. Ein potentialfreies Tarifumschaltsignal wird dazu an Port 2 angeschlossen.Beim IC-M2 kann jeder Port (bzw. Haupt- und Nebentarif-Stand) über eine eigene MBus Primär- und Sekundäradresse angesprochen werden. Der IC-M2 verhält sich also wie zwei eigenständige MBus Slaves.Ein weiteres Merkmal des IC-M2 ist die Stichtagsfunktion. Der Anwender kann für beide Kanäle gleichzeitig einen jährlichen Stichtag setzen. Über die integrierte Echtzeituhr mit Kalenderfunktion werden dann die aktuellen Zählerstände am konfigurierten Datum um 00:00 Uhr (Tageswechsel zum Stichtagsdatum) gesondert abgespeichert. Das Stichtagsdatum kann nachträglich verändert werden, ohne dass die bis dahin gültigen Stichtagszählerstände verloren gehen.	MBus_NZR_02
+viessmann_datapointtype_name_MBus_NZR_02_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma NZR, anschließbar an die MBus-Erweiterung der Vitocom 300An den Ports des IC-M2 können bis zu zwei Impulsgeber gleichzeitig angeschlossen werden. Alternativ kann das Impulsspeichermodul im Tarifmodus betrieben werden. Ein potentialfreies Tarifumschaltsignal wird dazu an Port 2 angeschlossen.Beim IC-M2 kann jeder Port (bzw. Haupt- und Nebentarif-Stand) über eine eigene MBus Primär- und Sekundäradresse angesprochen werden. Der IC-M2 verhält sich also wie zwei eigenständige MBus Slaves.Ein weiteres Merkmal des IC-M2 ist die Stichtagsfunktion. Der Anwender kann für beide Kanäle gleichzeitig einen jährlichen Stichtag setzen. Über die integrierte Echtzeituhr mit Kalenderfunktion werden dann die aktuellen Zählerstände am konfigurierten Datum um 00:00 Uhr (Tageswechsel zum Stichtagsdatum) gesondert abgespeichert. Das Stichtagsdatum kann nachträglich verändert werden, ohne dass die bis dahin gültigen Stichtagszählerstände verloren gehen.	MBus_NZR_02_S01
+viessmann_datapointtype_name_Vitogate200EIB	Allgemeine Produktbeschreibung: LON-EIB-Gateway ZE-Id 208B	Vitogate200EIB
+viessmann_datapointtype_name_MBus_NZR_02_S02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma NZR, anschließbar an die MBus-Erweiterung der Vitocom 300An den Ports des IC-M2 können bis zu zwei Impulsgeber gleichzeitig angeschlossen werden. Alternativ kann das Impulsspeichermodul im Tarifmodus betrieben werden. Ein potentialfreies Tarifumschaltsignal wird dazu an Port 2 angeschlossen.Beim IC-M2 kann jeder Port (bzw. Haupt- und Nebentarif-Stand) über eine eigene MBus Primär- und Sekundäradresse angesprochen werden. Der IC-M2 verhält sich also wie zwei eigenständige MBus Slaves.Ein weiteres Merkmal des IC-M2 ist die Stichtagsfunktion. Der Anwender kann für beide Kanäle gleichzeitig einen jährlichen Stichtag setzen. Über die integrierte Echtzeituhr mit Kalenderfunktion werden dann die aktuellen Zählerstände am konfigurierten Datum um 00:00 Uhr (Tageswechsel zum Stichtagsdatum) gesondert abgespeichert. Das Stichtagsdatum kann nachträglich verändert werden, ohne dass die bis dahin gültigen Stichtagszählerstände verloren gehen.	MBus_NZR_02_S02
+viessmann_datapointtype_name_MBus_LUG_04_S07	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S07
+viessmann_datapointtype_name_MBus_LUG_04_S08	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S08
+viessmann_datapointtype_name_MBus_X01	Allgemeine Produktbeschreibung: Wärmemengenzähler - Firma unbekannt -, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_X01
+viessmann_datapointtype_name_WILO		WILO
+viessmann_datapointtype_name_MBus_Pollu_04	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Typ PolluTherm, QN 25, Fa. Sensus, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_04
+viessmann_datapointtype_name_VITODATA	Allgemeine Produktbeschreibung: Das Pseudo-Produkt _VITODATA repräsentiert die Gesamheit aller Produkt-Stammdaten. Zusammen mit den Dokumenten vom Typ Produktversion dokumentieren sie die Meilensteine der Produkt-Stammdaten.	_VITODATA
+viessmann_datapointtype_name_VBC701	Allgemeine Produktbeschreibung: Regler Wärmepumpen CU700	VBC701
+viessmann_datapointtype_name_MBus_Engelmann_sensor_01_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Engelmann Wärmezähler GmbH, Typ SensoStar, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_EngelmannSenso_01_S01
+viessmann_datapointtype_name_MBus_Pollu_04_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Typ PolluTherm, QN 25, Fa. Sensus, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_04_S01
+viessmann_datapointtype_name_MBus_ALL_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Allmess, Typ CF-E II, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_ALL_01
+viessmann_datapointtype_name_MBus_Schlumberger_02_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Schlumberger, Typ CF51, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Schlumberger_02_S01
+viessmann_datapointtype_name_MBus_Techem_06	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Techem, Typ ?, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Techem_06
+viessmann_datapointtype_name_MBus_Kampstrup_02	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Kampstrup, Typ xy, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_KampStrup_02
+viessmann_datapointtype_name_MBus_Kampstrup_03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Kampstrup, Typ xz, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_KampStrup_03
+viessmann_datapointtype_name_MBus_Kampstrup_04	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Kampstrup, Typ xzz, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_KampStrup_04
+viessmann_datapointtype_name_MBus_LUG_04_S09	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Landis und Gyr, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_LUG_04_S09
+viessmann_datapointtype_name_MBus_Kampstrup_01_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Kampstrup, Typ 401, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_KampStrup_01_S01
+viessmann_datapointtype_name_MBus_ABB_03	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma ABB, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_ABB_03
+viessmann_datapointtype_name_MBus_Pollu_02_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Pollu, Typ PolluCom E, PolluStat E & PolluTherm, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Pollu_02_S01
+viessmann_datapointtype_name_MBus_Siemens_03_S01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Siemens, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Siemens_03_S01
+viessmann_datapointtype_name_MBus_calorimeter_01	Allgemeine Produktbeschreibung: Wärmemengenzähler der Firma Kalorimeter, anschließbar an die MBus-Erweiterung der Vitocom 300	MBus_Kalorimeter_01
+viessmann_datapointtype_name_VBC700_AW	Allgemeine Produktbeschreibung: Vitocal-A Technische Produktbeschreibung: Vitocal-A	VBC700_AW
+viessmann_datapointtype_name_V333MW1S	Allgemeine Produktbeschreibung: Vitotronic 333 MW1S - Als Kopie von V333MW1	V333MW1S
+viessmann_datapointtype_name_V050HK3S	Allgemeine Produktbeschreibung: Vitotronic 050 HK3WS - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. - Als Kopie von V050HK3S	V050HK3S
+viessmann_datapointtype_name_V050HK1S	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Als Kopie von V050HK1W eingefügt	V050HK1S
+viessmann_datapointtype_name_V100GC1_7	Allgemeine Produktbeschreibung: Vitotronic 100 GC1 Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V100GC1_7
+viessmann_datapointtype_name_V100GC1_8	Allgemeine Produktbeschreibung: Vitotronic 100 GC1 Technische Produktbeschreibung: Softwarestand 8 und 9 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional)	V100GC1_8
+viessmann_datapointtype_name_V200GW1_7	Allgemeine Produktbeschreibung: Vitotronic 300 GW2 Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V200GW1_7
+viessmann_datapointtype_name_V200GW1_8	Allgemeine Produktbeschreibung: Vitotronic 300 GW2 Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional)	V200GW1_8
+viessmann_datapointtype_name_V200GW1_9	Allgemeine Produktbeschreibung: Vitotronic 300 GW2 Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional, neue Codierungen F8 bis FB)	V200GW1_9
+viessmann_datapointtype_name_V333MW1_7	Allgemeine Produktbeschreibung: Vitotronic 333 MW1 Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V333MW1_7
+viessmann_datapointtype_name_V333MW1_8	Allgemeine Produktbeschreibung: Vitotronic 333 MW1 Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional)	V333MW1_8
+viessmann_datapointtype_name_V333MW1_9	Allgemeine Produktbeschreibung: Vitotronic 333 MW1 Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional, neue Codierungen F8 bis FB)	V333MW1_9
+viessmann_datapointtype_name_V333MW1S_7	Allgemeine Produktbeschreibung: Vitotronic 333 MW1S Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V333MW1S_7
+viessmann_datapointtype_name_V333MW1S_8	Allgemeine Produktbeschreibung: Vitotronic 333 MW1S Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional)	V333MW1S_8
+viessmann_datapointtype_name_V333MW1S_9	Allgemeine Produktbeschreibung: Vitotronic 333 MW1S Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional, neue Codierungen F8 bis FB)	V333MW1S_9
+viessmann_datapointtype_name_V333MW2_2	Allgemeine Produktbeschreibung: Vitotronic 333 MW2 (Kaskadenregelung für Wandgeräte) Technische Produktbeschreibung: Softwarestand 2 (neue Codierungen F8 bis FB)	V333MW2_2
+viessmann_datapointtype_name_V300GW2_7	Allgemeine Produktbeschreibung: Vitotronic 300 GW2 Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V300GW2_7
+viessmann_datapointtype_name_V300GW2_8	Allgemeine Produktbeschreibung: Vitotronic 300 GW2 Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional)	V300GW2_8
+viessmann_datapointtype_name_V300GW2_9	Allgemeine Produktbeschreibung: Vitotronic 300 GW2 Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional, neue Codierungen F8 bis FB)	V300GW2_9
+viessmann_datapointtype_name_V050HK3W_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optiona	V050HK3W_7
+viessmann_datapointtype_name_V050HK3W_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vit	V050HK3W_8
+viessmann_datapointtype_name_V050HK3W_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK3W - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vit	V050HK3W_9
+viessmann_datapointtype_name_V050HK3S_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optiona	V050HK3S_7
+viessmann_datapointtype_name_V050HK3S_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vit	V050HK3S_8
+viessmann_datapointtype_name_V050HK3S_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK3S - Witterungsgeführte, digitale Heizkreisregelung für maximal drei Heizkreise mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vit	V050HK3S_9
+viessmann_datapointtype_name_V050HK1W_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V050HK1W_7
+viessmann_datapointtype_name_V050HK1W_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vitosolic 1	V050HK1W_8
+viessmann_datapointtype_name_V050HK1W_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK1W - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vitosolic 1	V050HK1W_9
+viessmann_datapointtype_name_V050HK1S_7	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 7 (0-10V Anschlußerweiterung optional)	V050HK1S_7
+viessmann_datapointtype_name_V050HK1S_8	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 8 (0-10V Anschlußerweiterung und Vitosolic 1	V050HK1S_8
+viessmann_datapointtype_name_V050HK1S_9	Allgemeine Produktbeschreibung: Vitotronic 050 HK1S - Witterungsgeführte, digitale Heizkreisregelung für einen Heizkreis mit Mischer und Speichertemperaturregelung. Technische Produktbeschreibung: Softwarestand 9 (0-10V Anschlußerweiterung und Vitosolic 1	V050HK1S_9
+viessmann_datapointtype_name_V_Scot_HC1_20	Technische Produktbeschreibung: ab Softwareindex20	VScotHC1_20
+viessmann_datapointtype_name_V_Scot_HO1_20	Technische Produktbeschreibung: ab Softwareindex 20	VScotHO1_20
+viessmann_datapointtype_name_V_Plus_HC1_20	Technische Produktbeschreibung: ab Softwareindex20	VPlusHC1_20
+viessmann_datapointtype_name_V_Plus_HO1_20	Technische Produktbeschreibung: ab Softwareindex 20	VPlusHO1_20
+viessmann_datapointtype_name_V_Pend_HO1_40	Technische Produktbeschreibung: ab Softwareindex 40	VPendHO1_40
+viessmann_datapointtype_name_V_Plus_HO1_40	Technische Produktbeschreibung: ab Softwareindex 40	VPlusHO1_40
+viessmann_datapointtype_name_V_Scot_HO1_40	Technische Produktbeschreibung: ab Softwareindex 40	VScotHO1_40
+viessmann_datapointtype_name_V_Pend_HC1_40	Technische Produktbeschreibung: ab Softwareindex 40	VPendHC1_40
+viessmann_datapointtype_name_V_Pend_HC2_40	Technische Produktbeschreibung: ab Softwareindex 40	VPendHC2_40
+viessmann_datapointtype_name_V_Plus_HC1_40	Technische Produktbeschreibung: ab Softwareindex 40	VPlusHC1_40
+viessmann_datapointtype_name_V_Plus_HC2_40	Technische Produktbeschreibung: ab Softwareindex 40	VPlusHC2_40
+viessmann_datapointtype_name_V_Scot_HC1_40	Technische Produktbeschreibung: ab Softwareindex 40	VScotHC1_40
+viessmann_datapointtype_name_V_Scot_HC2_40	Technische Produktbeschreibung: ab Softwareindex 40	VScotHC2_40
+viessmann_datapointtype_name_V200WO1A	Allgemeine Produktbeschreibung: Vitocal-G mit Vitotronic 200 (Typ WO1A) (ab 08/2010)	V200WO1A
+viessmann_ess_datapointtype_name_V_block_EM18_36	ESS BHKW - Vitobloc EM-18/36	VBlockEM18-36
+viessmann_datapointtype_name_VBC702_AW	Allgemeine Produktbeschreibung: Vitocal 3xx mit Vitotronic 200 (Typ WO1A) (ab 08/2010)	VBC702_AW
+viessmann_datapointtype_name_VBC702_S	Allgemeine Produktbeschreibung: Vitocal 200-S mit Vitotronic 200 (Typ WO1A) (ab 08/2010)	VBC702_S
+viessmann_ess_datapointtype_name_buffermgm	ESS - Puffermanagement	puffermgm
+viessmann_datapointtype_name_V100GC1A	Allgemeine Produktbeschreibung: Vitotronic 100 GC1 Technische Produktbeschreibung: Softwarestand 8 und 9 (0-10V Anschlußerweiterung und Vitosolic 100/200 optional)	V100GC1A
+viessmann_ess_datapointtype_name_V_block_EM50_81	ESS BHKW - Vitobloc EM-50/81	VBlockEM50-81
+viessmann_ess_datapointtype_name_V_block_EM70_115	ESS BHKW - Vitobloc EM-70/115	VBlockEM70-115
+viessmann_ess_datapointtype_name_V_block_EM140_207	ESS BHKW - Vitobloc EM-140/207	VBlockEM140-207
+viessmann_ess_datapointtype_name_V_block_EM199_263	ESS BHKW - Vitobloc EM-199/263	VBlockEM199-263
+viessmann_ess_datapointtype_name_V_block_EM199_293	ESS BHKW - Vitobloc EM-199/293	VBlockEM199-293
+viessmann_ess_datapointtype_name_V_block_EM238_363	ESS BHKW - Vitobloc EM-238/363	VBlockEM238-363
+viessmann_ess_datapointtype_name_V_block_EM363_498	ESS BHKW - Vitobloc EM-363/498	VBlockEM363-498
+viessmann_ess_datapointtype_name_V_block_EM401_549	ESS BHKW - Vitobloc EM-401/549	VBlockEM401-549
+viessmann_ess_datapointtype_name_V_block_BM36_66	ESS BHKW - Vitobloc EM-36/66	VBlockBM36-66
+viessmann_ess_datapointtype_name_V_block_BM55_80	ESS BHKW - Vitobloc EM-55/80	VBlockBM55-80
+viessmann_ess_datapointtype_name_V_block_BM98_150	ESS BHKW - Vitobloc EM-98/150	VBlockBM98-150
+viessmann_ess_datapointtype_name_V_block_BM123_177	ESS BHKW - Vitobloc EM-123/177	VBlockBM123-177
+viessmann_ess_datapointtype_name_V_block_BM190_238	ESS BHKW - Vitobloc EM-190/238	VBlockBM190-238
+viessmann_ess_datapointtype_name_V_block_BM366_437	ESS BHKW - Vitobloc EM-366/437	VBlockBM366-437
+viessmann_ess_datapointtype_name_VBlock_Unknown	ESS BHKW - Vitobloc Unbekannt	VBlock-Unbekannt
+viessmann_datapointtype_name_V300GW2A	Technische Produktbeschreibung: NR2 2011, GW5B für Systemregler 2013	V300GW2A
+viessmann_datapointtype_name_V200HK3A	Technische Produktbeschreibung: NR2 2011	V200HK3A
+viessmann_datapointtype_name_V300KMW1A	Technische Produktbeschreibung: Kaskade NR2 2011	V300KMW1A
+viessmann_datapointtype_name_V300KMW2A	Technische Produktbeschreibung: Kaskade NR2 2011	V300KMW2A
+viessmann_datapointtype_name_V200KO2B	Technische Produktbeschreibung: NR1 2011	V200KO2B
+viessmann_datapointtype_name_V100KC4B	Technische Produktbeschreibung: NR1 2011	V100KC4B
+viessmann_datapointtype_name_V_Scot_HO1_70	Technische Produktbeschreibung: ab Softwareindex 70 (Projekt Neptun)	VScotHO1_70
+viessmann_datapointtype_name_Vitocom100_LAN	Technische Produktbeschreibung: Vitocom 100 LAN1 (Heizungsrouter)	Vitocom100_LAN
+viessmann_datapointtype_name_V_Scot_HO1_72	Technische Produktbeschreibung: ab Softwareindex 72 (Projekt Neptun)	VScotHO1_72
+viessmann_datapointtype_name_Vitocom200_LAN_GP	Technische Produktbeschreibung: Vitocom 200 LAN / GPRS	Vitocom200_LAN_GP
+viessmann_datapointtype_name_CU401B_G	Allgemeine Produktbeschreibung: Vitocalxxx-G mit Vitotronic 200 (Typ WO1C) (ab 04/2012)	CU401B_G
+viessmann_datapointtype_name_V_Scot_HC1_90	Technische Produktbeschreibung: ab Softwareindex 90 (Projekt Jupiter)	VScotHC1_90
+viessmann_datapointtype_name_V_Scot_HO1_90	Technische Produktbeschreibung: ab Softwareindex 90 (Projekt Jupiter)	VScotHO1_90
+viessmann_datapointtype_name_CU401B_A	Allgemeine Produktbeschreibung: Vitocalxxx-A mit Vitotronic 200 (Typ WO1C) (ab 04/2012)	CU401B_A
+viessmann_datapointtype_name_CU401B_S	Allgemeine Produktbeschreibung: Vitocalxxx-S mit Vitotronic 200 (Typ WO1C) (ab 04/2012)	CU401B_S
+viessmann_ess_datapointtype_name_V_block_EM20_39	ESS BHKW - Vitobloc EM-20/39	VBlockEM20-39
+viessmann_ess_datapointtype_name_V_block_EM5	ESS BHKW - Vitobloc EM-5 / 13	VBlockEM5
+viessmann_datapointtype_name_Vitocom300_LAN_GP_Analog	Technische Produktbeschreibung: Vitocom 300 LAN / GPRS / Analog	Vitocom300_LAN_GP_Analog
+viessmann_datapointtype_name_M_Bus_4	@@viessmann.datapointtype.name.MBus|4	MBus|4
+viessmann_datapointtype_name_M_Bus_22	@@viessmann.datapointtype.name.MBus|22	MBus|22
+viessmann_datapointtype_name_VitotwinGW_BATI	Allgemeine Produktbeschreibung: Vitotwin-Gateway Typ BATI	VitotwinGW_BATI
+viessmann_datapointtype_name_M_Bus_6	@@viessmann.datapointtype.name.MBus|6	MBus|6
+viessmann_datapointtype_name_M_Bus_0	@@viessmann.datapointtype.name.MBus|0	MBus|0
+viessmann_datapointtype_name_M_Bus_1	@@viessmann.datapointtype.name.MBus|1	MBus|1
+viessmann_datapointtype_name_M_Bus_2	@@viessmann.datapointtype.name.MBus|2	MBus|2
+viessmann_datapointtype_name_M_Bus_3	@@viessmann.datapointtype.name.MBus|3	MBus|3
+viessmann_datapointtype_name_M_Bus_5	@@viessmann.datapointtype.name.MBus|5	MBus|5
+viessmann_datapointtype_name_M_Bus_7	@@viessmann.datapointtype.name.MBus|7	MBus|7
+viessmann_datapointtype_name_M_Bus_8	@@viessmann.datapointtype.name.MBus|8	MBus|8
+viessmann_datapointtype_name_M_Bus_9	@@viessmann.datapointtype.name.MBus|9	MBus|9
+viessmann_datapointtype_name_M_Bus_10	@@viessmann.datapointtype.name.MBus|10	MBus|10
+viessmann_datapointtype_name_M_Bus_11	@@viessmann.datapointtype.name.MBus|11	MBus|11
+viessmann_datapointtype_name_M_Bus_12	@@viessmann.datapointtype.name.MBus|12	MBus|12
+viessmann_datapointtype_name_M_Bus_13	@@viessmann.datapointtype.name.MBus|13	MBus|13
+viessmann_datapointtype_name_M_Bus_14	@@viessmann.datapointtype.name.MBus|14	MBus|14
+viessmann_datapointtype_name_M_Bus_15	@@viessmann.datapointtype.name.MBus|15	MBus|15
+viessmann_datapointtype_name_M_Bus_16	@@viessmann.datapointtype.name.MBus|16	MBus|16
+viessmann_datapointtype_name_M_Bus_17	@@viessmann.datapointtype.name.MBus|17	MBus|17
+viessmann_datapointtype_name_M_Bus_18	@@viessmann.datapointtype.name.MBus|18	MBus|18
+viessmann_datapointtype_name_M_Bus_19	@@viessmann.datapointtype.name.MBus|19	MBus|19
+viessmann_datapointtype_name_M_Bus_20	@@viessmann.datapointtype.name.MBus|20	MBus|20
+viessmann_datapointtype_name_M_Bus_21	@@viessmann.datapointtype.name.MBus|21	MBus|21
+viessmann_datapointtype_name_M_Bus_23	@@viessmann.datapointtype.name.MBus|23	MBus|23
+viessmann_datapointtype_name_M_Bus_24	@@viessmann.datapointtype.name.MBus|24	MBus|24
+viessmann_datapointtype_name_M_Bus_25	@@viessmann.datapointtype.name.MBus|25	MBus|25
+viessmann_datapointtype_name_M_Bus_26	@@viessmann.datapointtype.name.MBus|26	MBus|26
+viessmann_datapointtype_name_M_Bus_27	@@viessmann.datapointtype.name.MBus|27	MBus|27
+viessmann_datapointtype_name_M_Bus_28	@@viessmann.datapointtype.name.MBus|28	MBus|28
+viessmann_datapointtype_name_M_Bus_29	@@viessmann.datapointtype.name.MBus|29	MBus|29
+viessmann_datapointtype_name_M_Bus_30	@@viessmann.datapointtype.name.MBus|30	MBus|30
+viessmann_datapointtype_name_M_Bus_31	@@viessmann.datapointtype.name.MBus|31	MBus|31
+viessmann_datapointtype_name_M_Bus_32	@@viessmann.datapointtype.name.MBus|32	MBus|32
+viessmann_datapointtype_name_M_Bus_33	@@viessmann.datapointtype.name.MBus|33	MBus|33
+viessmann_datapointtype_name_M_Bus_34	@@viessmann.datapointtype.name.MBus|34	MBus|34
+viessmann_datapointtype_name_M_Bus_35	@@viessmann.datapointtype.name.MBus|35	MBus|35
+viessmann_datapointtype_name_M_Bus_36	@@viessmann.datapointtype.name.MBus|36	MBus|36
+viessmann_datapointtype_name_M_Bus_37	@@viessmann.datapointtype.name.MBus|37	MBus|37
+viessmann_datapointtype_name_M_Bus_38	@@viessmann.datapointtype.name.MBus|38	MBus|38
+viessmann_datapointtype_name_M_Bus_39	@@viessmann.datapointtype.name.MBus|39	MBus|39
+viessmann_datapointtype_name_M_Bus_41	@@viessmann.datapointtype.name.MBus|41	MBus|41
+viessmann_datapointtype_name_M_Bus_40	@@viessmann.datapointtype.name.MBus|40	MBus|40
+viessmann_datapointtype_name_Virtual_Hydraulic_Calibration	Virtueller Regelungstyp für den hydraulischen Abgleich.	VirtualHydraulicCalibration
+viessmann_datapointtype_name_V_block_EM20_39_18	ESS BHKW - Vitobloc EM-20/39 SAP: 7519058	VBlockEM20-39_18
+viessmann_datapointtype_name_V300MW3B	Technische Produktbeschreibung: Systemregler 2013	V300MW3B
+viessmann_datapointtype_name_V100GC1C	Allgemeine Produktbeschreibung: Vitotronic 100 GC1C für Systemregler 2013	V100GC1C
+viessmann_datapointtype_name_V_Sorp	Technische Produktbeschreibung: ab Softwareindex 150 (Vitosorp)	VSorp
+viessmann_datapointtype_name_EA2	Anschlusserweiterung EA2 für Systemregler 2013	EA2
+viessmann_datapointtype_name_Vitovalor	Technische Produktbeschreibung: Vitovalor 300-P	Vitovalor
+viessmann_datapointtype_name_V_Caldens	Technische Produktbeschreibung: ab Softwareindex 130 (Projekt Vitocaldens)	VCaldens
+viessmann_datapointtype_name_V_Caldens_HO1	Technische Produktbeschreibung: ab Softwareindex 150 (Projekt Vitocaldens)	VCaldens_HO1
+viessmann_datapointtype_name_M_Bus_101	@@viessmann.datapointtype.name.MBus|101	MBus|101
+viessmann_datapointtype_name_M_Bus_102	@@viessmann.datapointtype.name.MBus|102	MBus|102
+viessmann_datapointtype_name_V_block_EM6_15	ESS BHKW - Vitobloc EM-6/15	VBlockEM6-15
+viessmann_datapointtype_name_V_block_EM9_20	ESS BHKW - Vitobloc EM-9/20	VBlockEM9-20
+viessmann_datapointtype_name_V_block_EM530_660	ESS BHKW - Vitobloc EM-530/660	VBlockEM530-660
+viessmann_datapointtype_name_V300GW6B	Technische Produktbeschreibung: Vitotronic 300 GW6B	V300GW6B
+viessmann_datapointtype_name_Vitogate300BN	Allgemeine Produktbeschreibung: Vitogate 300 BN (BACnet) oder MB (Modbus)	Vitogate300BN
+viessmann_datapointtype_name_V_Scot_HO1_200	Technische Produktbeschreibung: ab Softwareindex 200, Projekt Vitodens 300 mit HO2B	VScotHO1_200
+viessmann_datapointtype_name_VitotwinGW_BATI_02	Allgemeine Produktbeschreibung: Vitotwin-Gateway Typ BATI	VitotwinGW_BATI_02
+viessmann_datapointtype_name_V_Scot_HO1_200_10	Technische Produktbeschreibung: ab Softwareindex 200, Projekt Vitodens 200 mit HO1B	VScotHO1_200_10
+viessmann_datapointtype_name_V_Scot_HC1_200_10	Technische Produktbeschreibung: ab Softwareindex 200 , Vitdens 200 2015	VScotHC1_200_10
+viessmann_datapointtype_name_V_Scot_HO1_200_20	Technische Produktbeschreibung: ab Softwareindex 200, F0: 20 - 29	VScotHO1_200_20
+viessmann_datapointtype_name_BESS	BatteryEnergyStorageSystem	BESS
+viessmann_datapointtype_name_Ecotronic	Allgemeine Produktbeschreibung: Ecotronic Köb	Ecotronic
+viessmann_datapointtype_name_V_Scot_HC2_200_11	Technische Produktbeschreibung: ab Softwareindex 200 ,F0 : 11,  Vitdens 200 HC2  2016	VScotHC2_200_11
+viessmann_datapointtype_name_V_Plus_HC1_130	ab Softwareindex 130 (Projekt Vitolacaldens, Öl-Hybrid-WP)	VPlusHC1_130
+viessmann_datapointtype_name_V_Scot_HO1_200_11	Technische Produktbeschreibung: ab Softwareindex 200, Projekt Vitodens 200 mit HO1B ab 04/2016	VScotHO1_200_11
+viessmann_datapointtype_name_V_Scot_HO1_200_01	Technische Produktbeschreibung: ab Softwareindex 200, Projekt Vitodens 300 mit HO2B, ab 08/2016 mit Lüftungsbedienung	VScotHO1_200_01
+viessmann_datapointtype_name_Vitogate200KNX	Allgemeine Produktbeschreibung: KNX-Gateway ZE-Id 0820	Vitogate200KNX
+viessmann_datapointtype_name_Ecotronic_100	Allgemeine Produktbeschreibung: Ecotronic 100 Köb	Ecotronic_100
+viessmann_datapointtype_name_Open_Thermal_baths_9_84	Erste Version eines OT Gerätes mit angepasstem SW Index	OpenTherm_9_84
+viessmann_datapointtype_name_VitotwinGW_BATI_03	Allgemeine Produktbeschreibung: Vitotwin-Gateway Typ BATI	VitotwinGW_BATI_03
+viessmann_datapointtype_name_Open_Thermal_baths_DEFAULT	Defaultregler ohne TSP	OpenTherm_DEFAULT
+viessmann_datapointtype_name_V100_CC1x	Allgemeine Produktbeschreibung: Vitotronic 100 CC1E und Vitotronic CC1I (NRP1.0)Konstant-Kesselregelung für Ein-und Mehrkesselanwendungen	V100CC1x
+viessmann_datapointtype_name_V200_CO1x	Vitotronic 200 CO1E / CO1I	V200CO1x
+viessmann_datapointtype_name_V300_CM1x	Vitotronic 300 CM1E / CM1I	V300CM1x
+viessmann_datapointtype_name_V_Scot_HC1_200_30	Technische Produktbeschreibung: ab Softwareindex 200 , F0: 30 - 39, Vitocrossal 100 	VScotHC1_200_30
+viessmann_datapointtype_name_V_Scot_HO1_200_30	Technische Produktbeschreibung: ab Softwareindex 200, Vitocrossal 100, F0: 30 - 39	VScotHO1_200_30
+viessmann_datapointtype_name_V_Scot_HC1_200	Technische Produktbeschreibung: ab Softwareindex 200 , Vitdens 200 2016	VScotHC1_200

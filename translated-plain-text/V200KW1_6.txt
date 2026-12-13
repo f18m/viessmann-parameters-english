@@ -1,0 +1,319 @@
+V200KW1_6	315	Device_identification_diode~0x00F8	0x00F8	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,145,146,148,152,156	ungueltig,Vitotronic 100 KC2,Vitotronic 150 KB1,Vitotronic 200 KW1,Vitotronic 200 KW2,Vitotronic 300 KW3
+V200KW1_6	5319	system_Ident_SX~0x00F8	0x00F8	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+V200KW1_6	10	ADC_Current_temperature_value_ATS~0x0800	0x0800	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	12	ADC_Current_temperature_value_KTS~0x0802	0x0802	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	14	ADC_Current_temperature_value_STS1~0x0804	0x0804	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	9	ADC_Current_temperature_value_AGTS~0x0808	0x0808	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	5375	Low_pass_temperature_value_KTS_A1~0x0810	0x0810	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	150	NULL
+V200KW1_6	5374	Low_pass_temperature_value_KTS~0x0810	0x0810	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	127	NULL
+V200KW1_6	5378	Low_pass_temperature_value_STS1~0x0812	0x0812	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	127	NULL
+V200KW1_6	5372	Low_pass_temperature_value_AGTS~0x0816	0x0816	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	500	NULL
+V200KW1_6	5360	Temperature_error_ATS~0x083A	0x083A	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	OK,Kurzschluss,nicht vorhanden,Referenzfehler
+V200KW1_6	5361	Temperature_error_KTS~0x083B	0x083B	NoConversion	R	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,nicht vorhanden,Referenzfehler,Referenzfehler,Referenzfehler,nicht vorhanden
+V200KW1_6	5364	Temperature_error_STS1~0x083C	0x083C	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,Referenzfehler,nicht vorhanden
+V200KW1_6	5359	Temperature_error_AGTS~0x083E	0x083E	NoConversion	R	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,Referenzfehler,nicht vorhanden
+V200KW1_6	244	Digital_output_burner~0x0842	0x0842	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	236	Digital_output_20~0x0843	0x0843	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	237	Digital_output_21~0x0845	0x0845	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	251	Digital_output_Storage_charging_pump~0x0845	0x0845	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	238	Digital_output_28~0x0846	0x0846	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	252	Digital_output_circulation_pump~0x0846	0x0846	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	243	Digital_output_Benner2~0x0849	0x0849	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	260	Digital_Input_BZ1~0x087F	0x087F	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	262	Digital_Input_External_Security~0x0881	0x0881	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	OK,ausgeloest
+V200KW1_6	264	Digital_Input_STB~0x0882	0x0882	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	OK,ausgeloest
+V200KW1_6	259	Digital_Input_Burner_malfunction~0x0883	0x0883	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	263	Digital_Input_SP~0x0885	0x0885	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	98	Operating_hours_burner_1~0x0886	0x0886	Sec2Hour	R	4		ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	108	Burner_starts~0x088A	0x088A	NoConversion	R	4			1	Int	NULL	0	1193045	NULL
+V200KW1_6	110	Burner_start_function_reset~0x088A	0x088A	NoConversion	R	4	0		NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	5385	time~0x088E	0x088E	DateTimeBCD	R/W	8			NULL	DateTime	NULL	NULL	NULL	NULL
+V200KW1_6	5367	Low_pass_temperature_RTS_A1M1~0x0896	0x0896	Div10	R	2	20	ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+V200KW1_6	10796	HO2B_Sensor_status_RTS_M1~0x089C	0x089C	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,Unterbrechung,Referenzfehler,Referenzfehler,,Nicht vorhanden
+V200KW1_6	22	AGTemperature_value_MAX~0x089F	0x089F	Div10	R	2		ecnUnit.Grad C	1	Float	NULL	0	500	NULL
+V200KW1_6	23	AGTemperature_value_MAXOperate~0x08A1	0x08A1	Div10	R/W	2		ecnUnit.Grad C	1	Float	NULL	0	500	NULL
+V200KW1_6	99	Operating_hours_Burner_1_Operation~0x08A7	0x08A7	Sec2Hour	R	4		ecnUnit.Stunden	1	Float	NULL	0	1193045	NULL
+V200KW1_6	100	Operating_hours_Burner_1_Operation_Function_Reset~0x08A7	0x08A7	Sec2Hour	R	4	0	ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	102	Operating_hours_Burner_2_Operation~0x08AB	0x08AB	Sec2Hour	R/W	4	0	ecnUnit.Stunden	1	Float	NULL	0	1193045	NULL
+V200KW1_6	103	Operating_hours_Burner_2_Operation_Function_Reset~0x08AB	0x08AB	Sec2Hour	R	4	0	ecnUnit.Stunden	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	2997	KM_Error_Pump_No_1_A1~0x0A35	0x0A35	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	5308	SW_index_NR1_FB1~0x0A40	0x0A40	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	5300	SW_index_Pump_No_1_A1~0x0A54	0x0A54	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	5306	SW_index_VitocomNR1~0x0A60	0x0A60	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	5287	SW_index_D2_NR1~0x0A64	0x0A64	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	5286	SW_index_AE_NR1~0x0A68	0x0A68	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	5304	SW_index_Solar_NR1~0x0A6C	0x0A6C	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	4685	Part_number_GWG_CodingPlug~0x1010	0x1010	HexByte2AsciiByte	R	7	0		NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	3104	KS_Map_Oil_identification_number~0x1030	0x1030	RotateBytes	R	2			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3141	KS_Map_OilMinTemperatureShutoffPoint_2~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3142	KS_Map_OilMinTempModBurnerOff~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3143	KS_Map_OilMinTempModBurnerOn~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3144	KS_Map_OilMinTempSt1Off~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3145	KS_Map_OilMinTempSt1In~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3146	KS_Map_OilMinTempSt2Off~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3147	KS_Map_OilMinTempSt2In~0x1030	0x1030	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3087	KS_Map_Oil_2nd_Exit_Point_Minimum_Stop_Shutdown_Battery~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3088	KS_Map_Oil_2nd_Exit_MinStfD_Shutdown~0x1040	0x1040	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3089	KS_Map_Oil_2nd_Exit_MinStfDHeiz_operation~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3090	KS_Map_Oil_2nd_Exit_Point_MinStfDReduzBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3091	KS_Map_Oil_2nd_Exit_MinStf_Heating_Operation~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3092	KS_Map_Oil2nd_Exit_Point_MinStf_ReduzBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3093	KS_Map_Oil_2nd_Committee_MinStf_SummerBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3096	KS_Map_OilInAfterHeatingCurveShutdownBtr~0x1040	0x1040	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3097	KS_Map_OilInAfterHeatingCurveDShutdown~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3098	KS_Map_OilIntoHeatingCurveDRedurrBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3099	KS_Map_Oil_In_After_Heating_Curve_Heating_Btr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3100	KS_Map_Oil_In_After_Heating_Curve_DHeatingBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3101	KS_Map_Oil_In_After_Heating_Curve_Reduction_Btr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3102	KS_Map_OilIntoHeatingCurveSummerBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3113	KS_Map_Oil_Minimum_St_in_case_of_frost_danger_Shutdown_device~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3114	KS_Map_OilMinStInFrostDangerDShutdown~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3115	KS_Map_OelMinStBeifDanger_of_FrostDHeating_Tr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3116	KS_Map_OelMinStBeifDanger_of_FrostDReduzBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3117	KS_Map_OilMinStInCreamFrostHeeHeating_operation~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3118	KS_Map_OilMinStAtFrostDangleReducedBtr~0x1040	0x1040	NoConversion	R/W	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3119	KS_Map_OelMinStBeifDanger_of_FrostSomerBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3120	KS_Map_OilMinStfBurner2ShutdownBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3121	KS_Map_OilMinStfBurner2DShutdown~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3122	KS_Map_OilMinStfBrenner2DHeizBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3123	KS_Map_OilMinStfBrenner2DReduzBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3124	KS_Map_OilMinStfBrenner2HeizBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3125	KS_Map_OilMinStfBrenner2ReducBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3126	KS_Map_OilMinStfBrenner2SummerBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3127	KS_Map_OilMinStfWithNoFrostDangerShutdownBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3128	KS_Map_OilMinStfWithNoFrostDangerDShutdown~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3129	KS_Map_OilMinStfWithNoFrostDangerDHeil~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3130	KS_Map_OilMinStfWithNoFrostDangerDReduzBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3131	KS_Map_OilMinStfWithNoFrostDangerHeatingBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3132	KS_Map_OilMinStfWithNoFrostRiskReducedBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3133	KS_Map_OilMinStfWithWithoutFrostDangerSummerBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3134	KS_Map_OilMinStfDespiteSetpointShutdownBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3135	KS_Map_OilMinStfDespiteSetpointDShutdown~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3136	KS_Map_OelMinStfDespiteSetpointDHeatrBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3137	KS_Map_OelMinStfDespiteSetpointDReduzBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3138	KS_Map_Oil_Minimum_Stuff_Despite_Setpoint_Heating_Unit~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3139	KS_Map_OilMinStfDespite_SetpointReducedBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3140	KS_Map_OelMinStfDespiteSetpointSummerBtr~0x1040	0x1040	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3025	KS_Map_Gas_identification_number~0x1060	0x1060	RotateBytes	R	2			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	3063	KS_Map_GasMinTemPS_cutoff_point_2~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3064	KS_Map_GasMinTempModBurnerOff~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3065	KS_Map_GasMinTempModBurnerEin~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3066	KS_Map_GasMinTempSt1Off~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3067	KS_Map_gas_Min_Temp_St1_On~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3068	KS_Map_GasMinTempSt2Off~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3069	KS_Map_gas_Min_Temp_St2_On~0x1060	0x1060	NoConversion	R	1		ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3008	KS_Map_Gas_2nd_Exit_MinStf_ShutdownBtr~0x1070	0x1070	NoConversion	R	0			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3009	KS_Map_Gas_2nd_Exit_MinStfD_Shutdown~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3010	KS_Map_Gas_2nd_outlet_minimum_heat_pump_operation~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3011	KS_Map_Gas2terAusschktMinStfDReduzBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3012	KS_Map_Gas_2nd_outlet_MinStf_Heating_operation~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3013	KS_Map_Gas2terAusschktMinStfReduzBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3014	KS_Map_Gas2terAusschktMinStfSommerBtr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3017	KS_Map_Gas_on_after_heating_curve_shutdown~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3018	KS_Map_Gas_on_after_heating_curve_shutdown~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3019	KS_Map_GasInAfterHeatingCurveDReduzrBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3020	KS_Map_Gas_In_After_Heating_Curve_Heating_Btr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3021	KS_Map_Gas_In_after_heating_curve_DHeil_Btr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3022	KS_Map_Gas_In_After_Heating_Curve_Reduction_Btr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3023	KS_Map_Gas_In_After_Heating_Curve_Summer_Btr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3035	KS_Map_Gas_Minimum_Stop_In_Case_of_Frost_Danger_Shutdown_Btr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3036	KS_Map_Gas_Minimum_Stops_If_Frost_Danger_Shutdown~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3037	KS_Map_GasMinStBeiFrostgefahrDHeizBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3038	KS_Map_GasMinStBeif_Frost_DangerDReduzBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3039	KS_Map_Gas_Minimum_St_in_case_of_frost_danger_Heating_operation~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3040	KS_Map_GasMinimumStBeifFrostDeficiencyReducedBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3041	KS_Map_GasMinStBeiFrostgefahrSommerBtr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3042	KS_Map_gas_Min_Stf_Brenner2_Shutdown_Btr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3043	KS_Map_GasMinStfBrenner2DShutdown~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3044	KS_Map_gas_Min_Stf_Brenner2_D_Heating_Btr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3045	KS_Map_gas_Min_Stf_Brenner2_D_Reduce_Btr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3046	KS_Map_gas_Min_Stf_Brenner2_Heating_Btr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3047	KS_Map_GasMinStfBrenner2ReducBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3048	KS_Map_gas_Min_Stf_Brenner2_Summer_Btr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3049	KS_Map_GasMinStfWithNoFrostDangerShutoffBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3050	KS_Map_GasMinStfWithNoFrostDangerDShutoff~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3051	KS_Map_GasMinStfWithNoFrostDangerDHeizureBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3052	KS_Map_GasMinStfWithNoFrostDangerDReduzBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3053	KS_Map_GasMinStfWithNoFrostDangerHeatingBtr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3054	KS_Map_GasMinStfWithNoFrostRiskReducedBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3055	KS_Map_GasMinStfWithNoFrostDangerSummerBtr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3056	KS_Map_GasMinStfDespite_SetpointShutdownBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3057	KS_Map_GasMinStfDespiteSetpointDShutdown~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3058	KS_Map_GasMinStfDespiteSetpointDHeizerBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3059	KS_Map_GasMinStfTrotwertDReduzBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3060	KS_Map_GasMinStfDespiteSetpointHeizBtr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3061	KS_Map_GasMinStfDespite_SetpointReducedBtr~0x1070	0x1070	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3062	KS_Map_GasMinStfDespiteSetpointSummerBtr~0x1070	0x1070	NoConversion	R	16			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	55	Operating_mode_A1M1~0x2301	0x2301	NoConversion	R/W	1	3		NULL	VarChar	NULL	NULL	NULL	5,4,3,2,1,0	Abschalt,Heizen + WW,Heizen + WW,Dauernd Normal,Dauernd Reduziert,Nur WW
+V200KW1_6	88	Operating_Economy_Mode_A1M1~0x2302	0x2302	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	76	Party_operation_A1M1~0x2303	0x2303	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	70	Operating_Level_A1M1~0x2304	0x2304	NoConversion	R/W	1	0	ecnUnit.K	1	Float	NULL	-13	40	NULL
+V200KW1_6	67	Control_Tilt_A1M1~0x2305	0x2305	Div10	R/W	1	1.4		0.1	Float	NULL	0.2	3.5	NULL
+V200KW1_6	82	Operating_RT_Setpoint_A1M1~0x2306	0x2306	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	3	37	NULL
+V200KW1_6	85	Operating_RT_Setpoint_Reduced_A1M1~0x2307	0x2307	NoConversion	R/W	1	3	ecnUnit.Grad C	1	Int	NULL	3	37	NULL
+V200KW1_6	79	UserRoomTemperatureSetpoint_party_A1_M1~0x2308	0x2308	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	4	37	NULL
+V200KW1_6	306	Holiday_Start_A1M1~0x2309	0x2309	DateBCD	R/W	8	1970-01-01 00:00:00		NULL	DateTime	3	NULL	NULL	NULL
+V200KW1_6	309	HolidayEndA1M1~0x2311	0x2311	DateBCD	R/W	8	1970-01-01 00:00:00		NULL	DateTime	3	NULL	NULL	NULL
+V200KW1_6	708	HK_Current_operating_mode_A1M1~0x2500	0x2500	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3	Abschaltbetrieb,Reduzierter Betrieb,Normalbetrieb,Normalbetrieb
+V200KW1_6	717	HK_Risk_of_frost_activeA1M1~0x2500	0x2500	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	732	HK_Current_room_setpoint_temperature_A1M1~0x2500	0x2500	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+V200KW1_6	771	HK_VT_SetpointTemperature_A1M1~0x2500	0x2500	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	736	HK_Controller_variant_A1M1_NR1~0x2521	0x2521	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5	Konstantregelung,Waermebedarfsgefuehrte Regelung,Witterungsgefuehrte Regelung,Raumregelung,Estrichprogramm aktiv,Heizkreis nicht vorhanden
+V200KW1_6	735	HK_Controller_variant_A1M1~0x2521	0x2521	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5	Konstantregelung,VT-Soll-Vorgabe ueber LON,Witterungsgefuehrte Regelung,Raumregelung,Estrichprogramm aktiv,Heizkreis nicht vorhanden
+V200KW1_6	714	HK_Holiday_operation_A1M1~0x2535	0x2535	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	3456	Night_contact_HKPA1~0x254E	0x254E	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	1055	KA0_Remote_control_identifier_A1M1~0x27A0	0x27A0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	nicht vorhanden,Vitotrol 200,Vitotrol 300
+V200KW1_6	1056	KA0_Config_ID_Remote_Control_A1M1~0x27A0	0x27A0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 ohne,1 mit Vitotrol 200,2 mit Vitotrol 300
+V200KW1_6	1059	KA2_ConfiStoragePriority_A1M1~0x27A2	0x27A2	NoConversion	R/W	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	0 kein Speichervorrang,1 Vorrang auf Mischer,2 Speichervorrang,3 gleitender Vorrang,4 gleitender Vorrang,5 gleitender Vorrang,6 gleitender Vorrang,7 gleitender Vorrang,8 gleitender Vorrang,9 gleitender Vorrang,10 gleitender Vorrang,11 gleitender Vorrang,12 gleitender Vorrang,13 gleitender Vorrang,14 gleitender Vorrang,15 gleitender Vorrang
+V200KW1_6	1065	KA3_ConfFrostgrenzeA1M1~0x27A3	0x27A3	NoConversion	R/W	1	2	ecnUnit.Grad C	1	Float	NULL	-9	15	NULL
+V200KW1_6	1072	KA4_ConfigNo_frost_protection_functionA1M1~0x27A4	0x27A4	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 aktiv,1 blockiert
+V200KW1_6	1075	KA5_Conf_Summer_Saving_Switch_Threshold_A1M1~0x27A5	0x27A5	NoConversion	R/W	1	5		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15	0 ohne HPL-Funktion,1 AT > RTsoll + 5 K,2 AT > RTsoll + 4 K,3 AT > RTsoll + 3 K,4 AT > RTsoll + 2 K,5 AT > RTsoll + 1 K,6 AT > RTsoll,7 AT > RTsoll - 1 K,8 AT > RTsoll - 2 K,9 AT > RTsoll - 3 K,10 AT > RTsoll - 4 K,11 AT > RTsoll - 5 K,12 AT > RTsoll - 6 K,13 AT > RTsoll - 7 K,14 AT > RTsoll - 8 K,15 AT > RTsoll - 9 K
+V200KW1_6	1078	KA6_ConfAbsoluteSummerSavingsA1M1~0x27A6	0x27A6	NoConversion	R/W	1	36	ecnUnit.Grad C	1	Int	NULL	5	36	NULL
+V200KW1_6	1081	KA7_Conf_Mixer_Saving_Function_M1~0x27A7	0x27A7	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne,1 Mischersparfunktion
+V200KW1_6	1086	KA9_ConfiHKpumpeAtReducedA1M1_NR1~0x27A9	0x27A9	NoConversion	R/W	1	0		1	Int	NULL	0	15	NULL
+V200KW1_6	1101	KB0_Conf_Room_Connection_A1M1~0x27B0	0x27B0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3	0 WS - WS,1 WS - RS,2 RS - WS,3 RS - RS
+V200KW1_6	1104	KB2_ConfRoomInfluenceA1M1~0x27B2	0x27B2	NoConversion	R/W	1	8		1	Int	NULL	0	31	NULL
+V200KW1_6	1107	KB5_Conf_Room_Summer_Savings_GWGA1M1~0x27B5	0x27B5	NoConversion	R/W	1	0		1	Int	NULL	0	8	NULL
+V200KW1_6	1113	KB6_ConfQuickCorrectionA1M1~0x27B6	0x27B6	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 inaktiv,1 aktiv
+V200KW1_6	1116	KB7_ConfiPowerOn_Optimization_A1M1~0x27B7	0x27B7	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	AUS,EIN bis 2 Std 30 Min,EIN bis 15 Std 50 Min
+V200KW1_6	1119	KB8_Confi_Heating_gradient_A1M1~0x27B8	0x27B8	NoConversion	R/W	1	10		1	Int	NULL	10	255	NULL
+V200KW1_6	1122	KB9_ConfLearningSwitchA1M1~0x27B9	0x27B9	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 inaktiv,1 aktiv
+V200KW1_6	2832	KC0_Config_Shutdown_Optimization_A1M1~0x27C0	0x27C0	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 AUS,1 EIN maximale Vorverschiebung 1 Stunde,2 EIN maximale Vorverschiebung 2 Stunden
+V200KW1_6	2835	KC1_Confirmation_Reduction_Time_A1M1~0x27C1	0x27C1	Mult10	R/W	1	0	ecnUnit.Minuten	1	Float	NULL	0	12	NULL
+V200KW1_6	2838	KC2_ConfLearningShutdownA1M1~0x27C2	0x27C2	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Ohne Lernen,1 Mit Lernen
+V200KW1_6	2847	KC5_ConfigMinimum_limitA1M1~0x27C5	0x27C5	NoConversion	R/W	1	20	ecnUnit.Grad C	1	Int	NULL	1	127	NULL
+V200KW1_6	2859	KC8_ConfiBegrenzung_RaumflussA1M1~0x27C8	0x27C8	NoConversion	R/W	1	31		1	Int	NULL	1	31	NULL
+V200KW1_6	2880	KD5_ConfImpactExtBA_Switch_A1M1~0x27D5	0x27D5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Abschalt-Reduziert,1 Heizbetrieb
+V200KW1_6	2886	KE1_ConfigOffsetRoomTemp_Target_temperature_A1M1~0x27E1	0x27E1	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Bereich 3 bis 23 °C,1 Bereich 10 bis 30 °C,2 Bereich 17 bis 37 °C
+V200KW1_6	2889	KE2_ConfigRoomTemp_Correction_Remote_Control_A1M1~0x27E2	0x27E2	NoConversion	R/W	1	50		1	Int	NULL	0	99	NULL
+V200KW1_6	2894	KE5_ConfigID_D_Pump_A1M1_KM~0x27E5	0x27E5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+V200KW1_6	2893	KE5_ConfigID_D_Pump_A1M1~0x27E5	0x27E5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 stufig,1 drehzahlgeregelt
+V200KW1_6	2900	KE6_ConfiDPumpeMaxDrehzahlA1M1~0x27E6	0x27E6	NoConversion	R/W	1	100	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+V200KW1_6	2905	KE7_ConfiDPumpeMinDrehzahlA1M1~0x27E7	0x27E7	NoConversion	R/W	1	20	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+V200KW1_6	2910	KE8_ConfiDPump_speedAuxiliary_operationA1M1~0x27E8	0x27E8	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	Minimal,Reduziert
+V200KW1_6	2915	KE9_ConfiDPumpeMinDrehzahlreduzierA1M1~0x27E9	0x27E9	NoConversion	R/W	1	20	ecnUnit.Prozent	1	Int	NULL	0	100	NULL
+V200KW1_6	2961	KF2_Confirmation_Party_Time_A1M1_NR1~0x27F2	0x27F2	NoConversion	R/W	1	0	ecnUnit.Stunden	1	Int	NULL	0	12	NULL
+V200KW1_6	2976	KF8_ConfStartModTRSolllredA1~0x27F8	0x27F8	NoConversion	R/W	1	-5	ecnUnit.Grad C	1	Float	NULL	-61	10	NULL
+V200KW1_6	2979	KF9_ConfEndeModTRSollredA1~0x27F9	0x27F9	NoConversion	R/W	1	-14	ecnUnit.Grad C	1	Float	NULL	-60	10	NULL
+V200KW1_6	2982	KFA_ConfiUberhoehungVTSollA1~0x27FA	0x27FA	NoConversion	R/W	1	20	ecnUnit.Prozent	1	Int	NULL	0	50	NULL
+V200KW1_6	2985	KFB_ConfDauerUberhoehungVTSollA1~0x27FB	0x27FB	Mult2	R/W	1	60	ecnUnit.Minuten	1	Float	NULL	0	300	NULL
+V200KW1_6	6052	Flow_temperature_M1~0x2900	0x2900	Div10	R	2	20	ecnUnit.Grad C	NULL	Float	NULL	0	127	NULL
+V200KW1_6	4679	Return_temperature_M1~0x2902	0x2902	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	8400	Flow_temperature_status_A1M1~0x2904	0x2904	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,nicht vorhanden,Referenzfehler,Referenzfehler,Referenzfehler,nicht vorhanden
+V200KW1_6	12541	Status_17_A1M1~0x2905	0x2905	NoConversion	R	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6	OK,Kurzschluss,nicht vorhanden,Referenzfehler,Referenzfehler,Referenzfehler,nicht vorhanden
+V200KW1_6	729	HK_Pump_condition_A1M1~0x2906	0x2906	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	2881	KD5_ConfImpactExtBA_Switching_M2~0x37D5	0x37D5	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Abschalt-Reduziert,1 Heizbetrieb
+V200KW1_6	2948	boiler_temperature_NR1~0x5500	0x5500	Div10	R	2		ecnUnit.Grad C	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	2955	Boiler_setpoint_temperature~0x5502	0x5502	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	150	NULL
+V200KW1_6	5373	Low_pass_temperature_value_ATS~0x5525	0x5525	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	-60	60	NULL
+V200KW1_6	314	Mixed_AT~0x5527	0x5527	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	-60	60	NULL
+V200KW1_6	11927	Post_heating_suppression~0x55FE	0x55FE	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	115	burner_type_current~0x5702	0x5702	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	einstufig,zweistufig,modulierend
+V200KW1_6	808	K02_Confibrenner_type~0x5702	0x5702	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 einstufig,1 zweistufig,2 modulierend
+V200KW1_6	811	K03_ConfOelGasOperation~0x5703	0x5703	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Gasbetrieb,1 Oelbetrieb,nicht definiert
+V200KW1_6	812	K04_ConfKesselSwitchinghysteresis~0x5704	0x5704	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Standard,1 ERB 50,2 ERB 80
+V200KW1_6	814	K05_ConfDTK~0x5705	0x5705	NoConversion	R/W	1	8	ecnUnit.Prozent	1	Int	NULL	0	40	NULL
+V200KW1_6	816	K06_ConfKTMax_D~0x5706	0x5706	NoConversion	R/W	1	85	ecnUnit.Grad C	1	Int	NULL	20	127	NULL
+V200KW1_6	817	K06_ConfKTMax_NR1~0x5706	0x5706	NoConversion	R/W	1	85	ecnUnit.Grad C	1	Int	NULL	20	127	NULL
+V200KW1_6	837	K10_Config_switching_integral_heating_operation~0x5710	0x5710	NoConversion	R/W	1	20	ecnUnit.K Sec	1	Int	NULL	0	199	NULL
+V200KW1_6	838	K11_Config_switching_integral_storage_charging~0x5711	0x5711	NoConversion	R/W	1	20	ecnUnit.K Sec	1	Int	NULL	0	199	NULL
+V200KW1_6	839	K12_Config_shutdown_integral~0x5712	0x5712	NoConversion	R/W	1	20	ecnUnit.K Sec	1	Int	NULL	0	199	NULL
+V200KW1_6	840	K13_Conf_Switch_off_differential~0x5713	0x5713	NoConversion	R/W	1	6	ecnUnit.K	1	Int	NULL	0	20	NULL
+V200KW1_6	842	K15_Configuration_runtime_actuator_burner~0x5715	0x5715	NoConversion	R/W	1	15	ecnUnit.Sekunden	1	Int	NULL	5	199	NULL
+V200KW1_6	845	K16_ConfiOffsetModBrenner_NR1~0x5716	0x5716	NoConversion	R/W	1	6	ecnUnit.K	1	Int	NULL	0	15	NULL
+V200KW1_6	846	K17_ConfiKrModBrenner~0x5717	0x5717	NoConversion	R/W	1	12	ecnUnit.Prozent pro K	1	Int	NULL	0	255	NULL
+V200KW1_6	849	K18_ConfiTnModBrenner~0x5718	0x5718	NoConversion	R/W	2	300	ecnUnit.Sekunden	1	Int	NULL	1	1000	NULL
+V200KW1_6	850	K1A_ConfiAnfoptModBrenner~0x571A	0x571A	NoConversion	R/W	1	6	ecnUnit.Minuten	1	Int	NULL	0	60	NULL
+V200KW1_6	852	K1C_Config_start_delay_burner~0x571C	0x571C	NoConversion	R/W	1	120	ecnUnit.Sekunden	1	Int	NULL	0	199	NULL
+V200KW1_6	855	K1F_Configure_Exhaust_Temperature_Max_NR1~0x571F	0x571F	NoConversion	R/W	2	0	ecnUnit.Grad C	1	Int	NULL	0	500	NULL
+V200KW1_6	857	K1F_Configure_Exhaust_Temperature_Max_maintenance_NR1~0x571F	0x571F	NoConversion	R	2	0	ecnUnit.Grad C	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	860	K21_Confi_Operating_Hours_Burner_maintenance_NR1~0x5721	0x5721	NoConversion	R	2	0	ecnUnit.Stunden	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	861	K21_ConfiOperatingHoursBurnerWaiter_NR1~0x5721	0x5721	NoConversion	R/W	2	0	ecnUnit.Stunden	1	Int	NULL	0	9999	NULL
+V200KW1_6	863	K23_Confirmation_time_interval_maintenance~0x5723	0x5723	NoConversion	R	1	0	ecnUnit.Monate	NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	864	K23_Confirmation_time_interval_maintenance~0x5723	0x5723	NoConversion	R/W	1	0	ecnUnit.Monate	1	Int	NULL	0	24	NULL
+V200KW1_6	865	K24_ConfigStatus_maintenance~0x5724	0x5724	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	867	K24_Configuration_Status_Maintenance_Function_Reset~0x5724	0x5724	NoConversion	R	1	0		NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	869	K26_Confi_Consumption_Burner_1_NR1~0x5726	0x5726	Div10	R/W	2	0		0.1	Float	NULL	0	999.9	NULL
+V200KW1_6	873	K28_Confirmation_Interval_Ignition~0x5728	0x5728	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 inaktiv,1 aktiv
+V200KW1_6	874	K29_Confi_Consumption_Burner_2_NR1~0x5729	0x5729	Div10	R/W	2	0		0.1	Float	NULL	0	999.9	NULL
+V200KW1_6	888	K32_Conf_Target_temperature_External~0x5732	0x5732	NoConversion	R/W	1	70	ecnUnit.Grad C	1	Int	NULL	0	127	NULL
+V200KW1_6	889	K33_Confi_Burner_Request_External~0x5733	0x5733	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 alle Aktoren im Regelbetrieb,1 alle Pumpen aus alle Mischer zu
+V200KW1_6	51	operation_DHW_SetpointTemperature~0x6300	0x6300	NoConversion	R/W	1	50	ecnUnit.Grad C	1	Int	NULL	10	95	NULL
+V200KW1_6	7177	DHW_Target_temperature_current~0x6500	0x6500	Div10	R	2	50	ecnUnit.Grad C	1	Float	NULL	10	95	NULL
+V200KW1_6	7179	DHW_Status_NR1~0x650A	0x650A	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2	Ladung inaktiv,in Ladung,im Nachlauf
+V200KW1_6	3003	KM_Error_Vitosolic~0x6550	0x6550	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	5273	Solar_charging~0x6551	0x6551	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	1	aktiv,inaktiv
+V200KW1_6	5274	Solar_pump~0x6552	0x6552	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	5279	Solar_heat~0x6560	0x6560	NoConversion	R	4		ecnUnit.kWh	NULL	Int	NULL	0	4294967296	NULL
+V200KW1_6	5272	Solar_collector_temperature~0x6564	0x6564	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	-20	250	NULL
+V200KW1_6	5276	Solar_storage_temperature~0x6566	0x6566	Div10	R	2		ecnUnit.Grad C	0.1	Float	NULL	0	127	NULL
+V200KW1_6	5277	Solar_hours~0x6568	0x6568	NoConversion	R	2		ecnUnit.Stunden	1	Int	NULL	0	65536	NULL
+V200KW1_6	5278	Solar_SW_index~0x656A	0x656A	NoConversion	R	1			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	945	K55_ConfigDHW_algorithm_NR1~0x6755	0x6755	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	Standard,Adaptiv,2-Sensor
+V200KW1_6	947	K56_ConfigDHW_Target_temperature_range~0x6756	0x6756	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Bereich 10-60°C,1Bereich 10-95°C
+V200KW1_6	949	K58_ConfigDHW_Target_temperature_2~0x6758	0x6758	NoConversion	R/W	1	0	ecnUnit.Grad C	1	Int	NULL	0	95	NULL
+V200KW1_6	950	K59_ConfigDHW_Switch_on_offset~0x6759	0x6759	NoConversion	R/W	1	0	ecnUnit.K	NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7,8,9,10	2 ½  K unter Soll,1 K unter Soll,2 K unter Soll,3 K unter Soll,4 K unter Soll,5 K unter Soll,6 K unter Soll,7 K unter Soll,8 K unter Soll,9 K unter Soll,10 K unter Soll
+V200KW1_6	953	K60_ConfigDHW_Boiler_offset~0x6760	0x6760	NoConversion	R/W	1	20	ecnUnit.K	1	Int	NULL	10	50	NULL
+V200KW1_6	955	K61_ConfiLpumpeKTababh_ngig_NR1~0x6761	0x6761	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 KT-abhaengig,1 KT-unabhaengig
+V200KW1_6	956	K62_ConfiL_pump_afterrun~0x6762	0x6762	NoConversion	R/W	1	10	ecnUnit.Minuten	1	Int	NULL	0	15	NULL
+V200KW1_6	959	K64_ConfigDHW_At_Party_Normal~0x6764	0x6764	NoConversion	R/W	1	2		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 AUS,1 nach Schaltuhr,2 EIN
+V200KW1_6	962	K66_ConfAccessWW_SetpointTemperature~0x6766	0x6766	NoConversion	R/W	1	4		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7	0 Bedienteil,1 Bed + FB1,2 Bed + FB2,3 Bed + FB3,4 Bed + FB1+FB2+FB3,5 FB1,6 FB2,7 FB3
+V200KW1_6	963	K67_ConfigDHW_Setpoint3~0x6767	0x6767	NoConversion	R/W	1	40		1	Int	NULL	0	95	NULL
+V200KW1_6	971	K70_ConfiZpumpeRelaisausgabe~0x6770	0x6770	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Regelfunktion,1 Relaisausgang
+V200KW1_6	972	K71_ConfiZpumpeBeiWW_Setpoint1~0x6771	0x6771	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Regelfunktion,1 AUS,2 EIN
+V200KW1_6	973	K72_ConfiZpumpeBeiWW_Setpoint2~0x6772	0x6772	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Regelfunktion,1 AUS,2 EIN
+V200KW1_6	974	K73_ConfiZ_pump_interval_release~0x6773	0x6773	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7	0 Schaltuhr,1 pro Stunde,2 pro Stunde,3 pro Stunde,4 pro Stunde,5 pro Stunde,6 pro Stunde,EIN
+V200KW1_6	975	K74_ConfiZ_Pump_Short_Time~0x6774	0x6774	NoConversion	R/W	1	5	ecnUnit.Minuten	1	Int	NULL	0	15	NULL
+V200KW1_6	976	K75_ConfiZ_pump_in_economy_mode~0x6775	0x6775	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Regelfunktion,1 AUS
+V200KW1_6	91	Control_unit_SW_index~0x7330	0x7330	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	NULL
+V200KW1_6	282	FB_A1_SW_index~0x7332	0x7332	NoConversion	R	1			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	4252	Relay_test_V200KW1_NR1~0x7500	0x7500	NoConversion	R/W	1			NULL	VarChar	NULL	NULL	NULL	0,1,3,4,5,6,7,24,12,13,14	INAKTIV,ALLE PASSIV,BRENNER STUFE 1,BRENNER STUFE 2,BRENNER MOD AUF,BRENNER MOD NEUTRAL,BRENNER MOD ZU,HK-PUMPE A1-M1,SPEICHERPUMPE,ZIRKULATION,SAMMELSTOERUNG
+V200KW1_6	4259	Reset_Counter~0x7501	0x7501	NoConversion	R	2			NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	3155	Last_service_interval~0x756C	0x756C	LastCheckInterval	R	4		ecnUnit.Monate	NULL	Float	NULL	NULL	NULL	NULL
+V200KW1_6	3153	Last_burner_maintenance~0x7570	0x7570	LastBurnerCheck	R	4		ecnUnit.Stunden	1	Float	NULL	NULL	NULL	NULL
+V200KW1_6	4238	Oil_consumption_Reset~0x7574	0x7574	NoConversion	R	4	0	Liter	1	Float	NULL	0	4294672296	NULL
+V200KW1_6	4237	Oil_consumption~0x7574	0x7574	Div1000	R	4		Liter	1	Float	NULL	0	4294672296	NULL
+V200KW1_6	124	D2_Ex_Collective_fault~0x7579	0x7579	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	119	D2_Ex_BA_KK~0x757A	0x757A	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	120	D2_Ex_BA_M2~0x757A	0x757A	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	121	D2_Ex_burner_One~0x757A	0x757A	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	122	D2_Ex_burner_One2~0x757A	0x757A	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	123	D2_Ex_burner_Lock_out~0x757A	0x757A	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	125	D2_Ex_Fault~0x757A	0x757A	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	inaktiv,aktiv
+V200KW1_6	7182	Supply_pump~0x757C	0x757C	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	AUS,EIN
+V200KW1_6	275	External_Setpoint_0_10V~0x757D	0x757D	Div10	R	2	0	ecnUnit.Grad C	0.1	Float	NULL	0	120	NULL
+V200KW1_6	265	DIP_switch_KAE0_10V_Area~0x757F	0x757F	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0.1	10 bis 100 °C,30 bis 120 °C
+V200KW1_6	267	DIP_switch_KAE0_10V_PumpKR~0x757F	0x757F	NoConversion	R	1			NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4,5,6,7	0 ungültig,1 ungültig,2 ungültig,Nachtkontakt HKP A1/M1,4 ungültig,Nachtkontakt HKP M2,Nachtkontakt HKP M3,7 ungültig
+V200KW1_6	799	K00_ConfiAnlagenschemaV200_NR1_KW1~0x7700	0x7700	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	1.2	1 KK,2 KK  + WW
+V200KW1_6	941	K54_Solar_info~0x7754	0x7754	NoConversion	R	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	nicht vorhanden,Vitosolic 100,Vitosolic 200
+V200KW1_6	940	K54_Solar~0x7754	0x7754	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 ohne,1 Vitosolic 100,2 Vitosolic 200
+V200KW1_6	999	K7C_Config_Reset_Rule~0x777C	0x777C	NoConversion	R/W	1	0		NULL	Int	NULL	NULL	NULL	NULL
+V200KW1_6	1002	K80_ConfErrorDelay~0x7780	0x7780	Mult5	R/W	1	30	ecnUnit.Sekunden	5	Float	NULL	5	995	NULL
+V200KW1_6	1005	K81_ConfFunctionClockNR1~0x7781	0x7781	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0,1,2	0 Uhr ohne Sommerzeit,1 Uhr mit Sommerzeit,2 Funkuhr
+V200KW1_6	1006	K82_Confirmation_Summertime_Month~0x7782	0x7782	NoConversion	R/W	1	3		1	Int	NULL	1	12	NULL
+V200KW1_6	1007	K83_Confirmation_Summer_Week~0x7783	0x7783	NoConversion	R/W	1	5		1	Int	NULL	1	5	NULL
+V200KW1_6	1008	K84_Confirmation_Summer_Time_Day~0x7784	0x7784	NoConversion	R/W	1	7		1	Int	NULL	1	7	NULL
+V200KW1_6	1009	K85_Confirmation_Wintertime_Month~0x7785	0x7785	NoConversion	R/W	1	10		1	Int	NULL	1	12	NULL
+V200KW1_6	1010	K86_Confirmation_Winter_Week~0x7786	0x7786	NoConversion	R/W	1	5		1	Int	NULL	1	5	NULL
+V200KW1_6	1011	K87_Confirmation_Wintertime_Day~0x7787	0x7787	NoConversion	R/W	1	7		1	Int	NULL	1	7	NULL
+V200KW1_6	1012	K88_Confidence_Celsius_Fahrenheit~0x7788	0x7788	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 Celsius,1 Fahrenheit
+V200KW1_6	1014	K89_Confirmation_Participant_Recognition_KMBus~0x7789	0x7789	NoConversion	R/W	1	1		NULL	VarChar	NULL	NULL	NULL	0.1	0 keine Teilnehmerkennung,1 automatische Teilnehmerkennung
+V200KW1_6	1015	K8A_Confirmation_Terms_Active~0x778A	0x778A	NoConversion	R/W	1	175		NULL	VarChar	NULL	NULL	NULL	175.176	aktiv,inaktiv
+V200KW1_6	1020	K8E_Config_Access_Issues~0x778E	0x778E	NoConversion	R/W	1	4		NULL	VarChar	NULL	NULL	NULL	0,1,2,3,4	0 Bedienteil,1 Bed + FB1,2 Bed + FB2,3 Bed + FB3,4 Bed + FB1+FB2+FB3
+V200KW1_6	1022	K90_ConfiTimeconstOutsidetemperature~0x7790	0x7790	MultOffset	R/W	1	1280	ecnUnit.Minuten	10	Float	NULL	0	1990	NULL
+V200KW1_6	1027	K92_ConfiModuleM4~0x7792	0x7792	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 nicht vorhanden,1 vorhanden
+V200KW1_6	1030	K93_ConfSPOperation_Maintenance_Display~0x7793	0x7793	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 wirkt nicht,1 wirkt
+V200KW1_6	1031	K94_Identifier_connection_extension~0x7794	0x7794	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.2	nicht vorhanden,vorhanden
+V200KW1_6	1032	K94_Config_ID_Connection_Extension~0x7794	0x7794	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.2	0 ohne,2 mit Schaltmodul-V
+V200KW1_6	1035	K95_Identifier_DekatelM~0x7795	0x7795	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne Vitocom 100,1 mit Vitocom 100
+V200KW1_6	1036	K95_Identifier_Vitocom100~0x7795	0x7795	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+V200KW1_6	1050	K9D_Identifier_KAE0_10V~0x779D	0x779D	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	nicht vorhanden,vorhanden
+V200KW1_6	1051	K9D_ConfID_KAE0_10V~0x779D	0x779D	NoConversion	R/W	1	0		NULL	VarChar	NULL	NULL	NULL	0.1	0 ohne,1 vorhanden
+V200KW1_6	12646	Database_version_For_export	Databa	NoConversion	R	5	1.0.0		NULL	NText	NULL	NULL	NULL	NULL
+V200KW1_6	1	ecn_Status_Event_Type	ecnSta	NoConversion	R	0			NULL	VarChar	NULL	NULL	NULL	1,2,3,0	ecnStatusEventType~OK,ecnStatusEventType~Warning,ecnStatusEventType~Error,ecnStatusEventType~Undefined
+V200KW1_6	7183	ecnsys_Event_Type_Error	Error	NoConversion	R	90			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	7184	ecnsys_Event_Type_Error_index	ErrorI	NoConversion	R	10			NULL	Binary	NULL	NULL	NULL	NULL
+V200KW1_6	7608	ecnsys_Event_Type_Error_Notification	ErrorN	NoConversion	R	NULL			NULL	VarChar	NULL	NULL	NULL	NULL	e-ControlNet System Parameter
+V200KW1_6	7191	Switching_times_A1M1_HK	Schalt	NoConversion	R/W	56	0x30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF30B0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+V200KW1_6	7192	Switching_times_A1M1_DHW	Schalt	NoConversion	R/W	56	0x2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
+V200KW1_6	7193	Switching_times_A1M1_ZP	Schalt	NoConversion	R/W	56	0x2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF2BB0FFFFFFFFFFFF		NULL	Binary	NULL	NULL	NULL	NULL	Allgemeiner Wertetyp für Schaltzeiten
